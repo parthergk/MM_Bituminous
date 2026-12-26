@@ -11,7 +11,7 @@ export function HeroMovara({ onOpenQuote }) {
       {/* Background moody tanker photography */}
       <div className="absolute inset-0">
         <img
-          src="/images/hero-tanker.jpg"
+          src="/images/hero-tanker.png"
           alt="Crimson-red bulk bitumen emulsion tanker inside dark architectural concrete bay"
           className="w-full h-full object-cover object-center scale-[1.01]"
         />
