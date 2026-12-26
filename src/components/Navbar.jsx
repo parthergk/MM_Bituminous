@@ -22,12 +22,10 @@ export function Navbar({ onOpenQuote }) {
   return (
     <header className="fixed top-0 inset-x-0 z-50 px-3 sm:px-6 lg:px-8 pt-3 sm:pt-4 pointer-events-none">
       <div
-        style={{
-          background:
-            'linear-gradient(180deg, #121011 0%, #1B1516 58%, #2B1F21 100%)',
-        }}
-        className={`pointer-events-auto max-w-[1380px] mx-auto px-5 sm:px-6 py-2.5 border border-white/[0.1] flex items-center justify-between gap-6 transition-shadow duration-300 ${
-          scrolled ? 'shadow-[0_10px_28px_rgba(0,0,0,0.5)]' : 'shadow-[0_4px_18px_rgba(0,0,0,0.28)]'
+        className={`pointer-events-auto max-w-[1380px] mx-auto px-5 sm:px-6 py-2.5 backdrop-blur-md border flex items-center justify-between gap-6 transition-all duration-300 ${
+          scrolled
+            ? 'bg-[#0E1116]/92 border-white/[0.12] shadow-[0_10px_28px_rgba(0,0,0,0.45)]'
+            : 'bg-[#141517]/70 border-white/[0.10] shadow-[0_4px_18px_rgba(0,0,0,0.28)]'
         }`}
       >
         <a href="#top" className="inline-flex items-center gap-2.5 focus:outline-none shrink-0">
@@ -75,12 +73,7 @@ export function Navbar({ onOpenQuote }) {
 
       {/* Mobile Menu */}
       {mobileOpen && (
-        <div
-          style={{
-            background: 'linear-gradient(180deg, #1E1718 0%, #141112 100%)',
-          }}
-          className="pointer-events-auto md:hidden max-w-[1380px] mx-auto mt-1.5 border border-white/10 px-5 py-4 flex flex-col gap-3 text-white shadow-xl"
-        >
+        <div className="pointer-events-auto md:hidden max-w-[1380px] mx-auto mt-1.5 bg-[#0E1116]/95 backdrop-blur-md border border-white/10 px-5 py-4 flex flex-col gap-3 text-white shadow-xl">
           {NAV_LINKS.map((item) => (
             <a
               key={item.href}
