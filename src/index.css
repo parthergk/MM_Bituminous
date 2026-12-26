@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-asphalt: #0e1116;
+  --color-asphalt-light: #161b22;
+  --color-mm-navy: #0b3c78;
+  --color-mm-navy-dark: #072852;
+  --color-mm-crimson: #c41e22;
+  --color-mm-crimson-hover: #a5161a;
+  --color-mm-amber: #f2b705;
+  --color-concrete: #f3f4f6;
+  --color-concrete-deep: #e8eaed;
+  --color-ink: #11151c;
+  --color-ink-muted: #525d6c;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Subtle industrial grain overlay for hero & dark bands */
+.asphalt-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* KUKA-inspired precision corner-bracket frame */
+.tech-brackets {
+  position: relative;
+}
+
+.tech-brackets::before,
+.tech-brackets::after,
+.tech-brackets-inner::before,
+.tech-brackets-inner::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: currentColor;
+  pointer-events: none;
+  transition: width 220ms ease, height 220ms ease, border-color 220ms ease;
+}
+
+.tech-brackets::before {
+  top: 0;
+  left: 0;
+  border-top: 1.5px solid;
+  border-left: 1.5px solid;
+}
+
+.tech-brackets::after {
+  top: 0;
+  right: 0;
+  border-top: 1.5px solid;
+  border-right: 1.5px solid;
+}
+
+.tech-brackets-inner::before {
+  bottom: 0;
+  left: 0;
+  border-bottom: 1.5px solid;
+  border-left: 1.5px solid;
+}
+
+.tech-brackets-inner::after {
+  bottom: 0;
+  right: 0;
+  border-bottom: 1.5px solid;
+  border-right: 1.5px solid;
+}
+
+.tech-brackets:hover::before,
+.tech-brackets:hover::after,
+.tech-brackets:hover .tech-brackets-inner::before,
+.tech-brackets:hover .tech-brackets-inner::after {
+  width: 22px;
+  height: 22px;
+}
+
+@keyframes subtleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: subtleFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: subtleFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: subtleFadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+/* Custom hairline scrollbars for spec tables */
+.spec-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.spec-scroll::-webkit-scrollbar-thumb {
+  background: #c5ccd6;
+}
+.spec-scroll::-webkit-scrollbar-track {
+  background: #f1f3f5;
+}
