@@ -28,9 +28,9 @@ export function HeroMovara({ onOpenQuote }) {
       {/* Giant subtle architectural watermark flanking the upper concrete wall */}
       <div
         aria-hidden="true"
-        className="pointer-events-none select-none absolute inset-x-0 top-[14%] sm:top-[16%] flex justify-center overflow-hidden px-4"
+        className="pointer-events-none select-none absolute inset-x-0 top-[15%] sm:top-[17%] flex justify-center overflow-hidden px-4"
       >
-        <span className="font-display font-bold uppercase tracking-[0.14em] text-white/[0.06] text-[clamp(3.6rem,13vw,12rem)] leading-none whitespace-nowrap">
+        <span className="font-display font-bold uppercase tracking-[0.16em] text-white/[0.065] text-[clamp(3.2rem,10.5vw,9.2rem)] leading-none whitespace-nowrap">
           MM EMULSION
         </span>
       </div>
@@ -38,9 +38,9 @@ export function HeroMovara({ onOpenQuote }) {
       {/* Slightly above-center right metadata badge */}
       <div className="pointer-events-none absolute inset-x-0 top-[42%] -translate-y-1/2 z-10 w-full px-3 sm:px-6 lg:px-8">
         <div className="max-w-[1380px] mx-auto px-5 sm:px-6 flex items-center justify-end">
-          <div className="pointer-events-auto inline-flex items-center gap-2.5 px-3 py-1.5 bg-[#0E1116]/65 border border-white/15 backdrop-blur-xs">
-            <span className="w-2 h-2 bg-[#F2B705]" />
-            <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.16em] text-white/85">
+          <div className="pointer-events-auto inline-flex items-center gap-2 px-3 py-1.5 bg-[#0E1116]/70 border border-white/15 backdrop-blur-xs">
+            <span className="w-1.5 h-1.5 bg-[#F2B705]" />
+            <span className="font-mono-tech text-[10.5px] uppercase tracking-[0.15em] text-white/85">
               Karnal, Haryana · 100+ MT/Day Plant
             </span>
           </div>
@@ -51,23 +51,23 @@ export function HeroMovara({ onOpenQuote }) {
       <div className="relative z-10 w-full px-3 sm:px-6 lg:px-8 mt-auto pt-36 sm:pt-48">
         <div className="max-w-[1380px] mx-auto px-5 sm:px-6">
           {/* Eyebrow */}
-          <div className="flex items-center gap-2.5 mb-3 animate-fade-up">
+          <div className="flex items-center gap-2.5 mb-3.5 animate-fade-up">
             <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
-            <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.18em] text-white/75">
+            <span className="font-mono-tech text-[10.5px] sm:text-[11px] font-medium uppercase tracking-[0.16em] text-white/80">
               {COMPANY.certifications}
             </span>
           </div>
 
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 lg:gap-12">
             <div className="animate-fade-up">
-              <h1 className="font-display font-semibold text-white text-[clamp(1.85rem,3.1vw,2.85rem)] leading-[1.08] tracking-[-0.025em]">
+              <h1 className="font-display font-semibold text-white text-[clamp(2rem,3.4vw,3.15rem)] leading-[1.06] tracking-[-0.028em]">
                 <span className="block sm:whitespace-nowrap">Bitumen emulsions built</span>
                 <span className="block sm:whitespace-nowrap">to keep highways moving.</span>
               </h1>
             </div>
 
-            <div className="w-full max-w-[400px] lg:ml-auto animate-fade-up-delay-1">
-              <p className="text-[13.5px] sm:text-[14px] leading-[1.58] text-[#D1D5DB]">
+            <div className="w-full max-w-[410px] lg:ml-auto lg:pb-0.5 animate-fade-up-delay-1">
+              <p className="text-[13.5px] sm:text-[14px] leading-[1.6] text-[#D4D8DF]">
                 Automated computerized emulsification delivering uniform PMB, RS-1, SS-1, MS, and
                 Cold Mix bitumen emulsions for national highways, PWD, and PMGSY projects.
               </p>
@@ -76,7 +76,7 @@ export function HeroMovara({ onOpenQuote }) {
                 <button
                   type="button"
                   onClick={() => onOpenQuote()}
-                  className="group w-full flex items-center justify-between pb-2.5 border-b border-white/25 hover:border-white/60 text-[13px] font-medium tracking-[0.02em] text-white transition-colors cursor-pointer"
+                  className="group w-full flex items-center justify-between pb-2.5 border-b border-white/25 hover:border-white/60 text-[13.5px] font-medium tracking-[0.02em] text-white transition-colors cursor-pointer"
                 >
                   <span>Request a Quote</span>
                   <ArrowRight
