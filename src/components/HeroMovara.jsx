@@ -36,52 +36,55 @@ export function HeroMovara({ onOpenQuote }) {
       </div>
 
       {/* Top spacer & minimal right metadata badge */}
-      <div className="relative z-10 max-w-[1380px] w-full mx-auto px-5 sm:px-8 pt-4 sm:pt-6 flex items-center justify-end">
-        <div className="inline-flex items-center gap-2.5 px-3 py-1.5 bg-[#0E1116]/65 border border-white/15 backdrop-blur-xs">
-          <span className="w-2 h-2 bg-[#F2B705]" />
-          <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.16em] text-white/85">
-            Karnal, Haryana · 100+ MT/Day Plant
-          </span>
+      <div className="relative z-10 w-full px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6">
+        <div className="max-w-[1380px] mx-auto px-5 sm:px-6 flex items-center justify-end">
+          <div className="inline-flex items-center gap-2.5 px-3 py-1.5 bg-[#0E1116]/65 border border-white/15 backdrop-blur-xs">
+            <span className="w-2 h-2 bg-[#F2B705]" />
+            <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.16em] text-white/85">
+              Karnal, Haryana · 100+ MT/Day Plant
+            </span>
+          </div>
         </div>
       </div>
 
       {/* Bottom Movara-inspired split headline & CTA row */}
-      <div className="relative z-10 max-w-[1380px] w-full mx-auto px-5 sm:px-8 mt-auto pt-36 sm:pt-48">
-        {/* Eyebrow */}
-        <div className="flex items-center gap-2.5 mb-3 animate-fade-up">
-          <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
-          <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.18em] text-white/75">
-            {COMPANY.certifications}
-          </span>
-        </div>
-
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end">
-          <div className="lg:col-span-7 animate-fade-up">
-            <h1 className="font-display font-semibold text-white text-[clamp(2rem,3.6vw,3.3rem)] leading-[1.06] tracking-[-0.025em] max-w-[520px]">
-              Emulsions built to
-              <br />
-              carry the highway.
-            </h1>
+      <div className="relative z-10 w-full px-3 sm:px-6 lg:px-8 mt-auto pt-36 sm:pt-48">
+        <div className="max-w-[1380px] mx-auto px-5 sm:px-6">
+          {/* Eyebrow */}
+          <div className="flex items-center gap-2.5 mb-3 animate-fade-up">
+            <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
+            <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.18em] text-white/75">
+              {COMPANY.certifications}
+            </span>
           </div>
 
-          <div className="lg:col-span-5 animate-fade-up-delay-1">
-            <p className="text-[13.5px] sm:text-[14px] leading-[1.55] text-[#D1D5DB] max-w-[420px]">
-              Automated computerized emulsification delivering uniform PMB, RS-1, SS-1, MS, and
-              Cold Mix bitumen emulsions for national highways, PWD, and PMGSY projects.
-            </p>
+          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 lg:gap-12">
+            <div className="animate-fade-up">
+              <h1 className="font-display font-semibold text-white text-[clamp(1.85rem,3.1vw,2.85rem)] leading-[1.08] tracking-[-0.025em]">
+                <span className="block sm:whitespace-nowrap">Bitumen emulsions built</span>
+                <span className="block sm:whitespace-nowrap">to keep highways moving.</span>
+              </h1>
+            </div>
 
-            <div className="mt-5 max-w-[420px]">
-              <button
-                type="button"
-                onClick={() => onOpenQuote()}
-                className="group w-full flex items-center justify-between pb-2.5 border-b border-white/25 hover:border-white/60 text-[13px] font-medium tracking-[0.02em] text-white transition-colors cursor-pointer"
-              >
-                <span>Request a Quote</span>
-                <ArrowRight
-                  size={15}
-                  className="text-[#C41E22] group-hover:translate-x-1 transition-transform"
-                />
-              </button>
+            <div className="w-full max-w-[400px] lg:ml-auto animate-fade-up-delay-1">
+              <p className="text-[13.5px] sm:text-[14px] leading-[1.58] text-[#D1D5DB]">
+                Automated computerized emulsification delivering uniform PMB, RS-1, SS-1, MS, and
+                Cold Mix bitumen emulsions for national highways, PWD, and PMGSY projects.
+              </p>
+
+              <div className="mt-5">
+                <button
+                  type="button"
+                  onClick={() => onOpenQuote()}
+                  className="group w-full flex items-center justify-between pb-2.5 border-b border-white/25 hover:border-white/60 text-[13px] font-medium tracking-[0.02em] text-white transition-colors cursor-pointer"
+                >
+                  <span>Request a Quote</span>
+                  <ArrowRight
+                    size={15}
+                    className="text-[#C41E22] group-hover:translate-x-1 transition-transform"
+                  />
+                </button>
+              </div>
             </div>
           </div>
         </div>
