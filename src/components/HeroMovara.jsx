@@ -35,19 +35,13 @@ export function HeroMovara({ onOpenQuote }) {
         </span>
       </div>
 
-      {/* Top spacer & minimal left metadata rail */}
-      <div className="relative z-10 max-w-[1380px] w-full mx-auto px-5 sm:px-8 pt-4 sm:pt-6 flex items-center justify-between">
+      {/* Top spacer & minimal right metadata badge */}
+      <div className="relative z-10 max-w-[1380px] w-full mx-auto px-5 sm:px-8 pt-4 sm:pt-6 flex items-center justify-end">
         <div className="inline-flex items-center gap-2.5 px-3 py-1.5 bg-[#0E1116]/65 border border-white/15 backdrop-blur-xs">
           <span className="w-2 h-2 bg-[#F2B705]" />
           <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.16em] text-white/85">
             Karnal, Haryana · 100+ MT/Day Plant
           </span>
-        </div>
-
-        <div className="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 bg-[#0E1116]/65 border border-white/15 backdrop-blur-xs font-mono-tech text-[10.5px] uppercase tracking-[0.16em] text-white/75">
-          <span>IS 8887:2017 / 2018</span>
-          <span className="text-white/30">·</span>
-          <span className="text-[#F2B705]">BIS Approved</span>
         </div>
       </div>
 
