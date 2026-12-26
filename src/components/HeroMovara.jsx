@@ -35,10 +35,10 @@ export function HeroMovara({ onOpenQuote }) {
         </span>
       </div>
 
-      {/* Top spacer & minimal right metadata badge */}
-      <div className="relative z-10 w-full px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6">
+      {/* Vertically centered right metadata badge */}
+      <div className="pointer-events-none absolute inset-x-0 top-1/2 -translate-y-1/2 z-10 w-full px-3 sm:px-6 lg:px-8">
         <div className="max-w-[1380px] mx-auto px-5 sm:px-6 flex items-center justify-end">
-          <div className="inline-flex items-center gap-2.5 px-3 py-1.5 bg-[#0E1116]/65 border border-white/15 backdrop-blur-xs">
+          <div className="pointer-events-auto inline-flex items-center gap-2.5 px-3 py-1.5 bg-[#0E1116]/65 border border-white/15 backdrop-blur-xs">
             <span className="w-2 h-2 bg-[#F2B705]" />
             <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.16em] text-white/85">
               Karnal, Haryana · 100+ MT/Day Plant
