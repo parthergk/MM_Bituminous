@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useEffect, useState } from 'react';
 import { CheckCircle2, Mail, Phone, X } from 'lucide-react';
 import { COMPANY, EMULSION_PRODUCTS } from '../data/products';

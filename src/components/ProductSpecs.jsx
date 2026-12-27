@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState } from 'react';
 import { ArrowRight, Check, FileText, PackageCheck } from 'lucide-react';
 import { COMPANY, EMULSION_PRODUCTS } from '../data/products';

@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import { ArrowRight, Download, Mail, MapPin, Phone } from 'lucide-react';
 import { COMPANY, EMULSION_PRODUCTS } from '../data/products';

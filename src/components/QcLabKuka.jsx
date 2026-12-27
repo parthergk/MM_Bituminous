@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState } from 'react';
 import { Maximize2, X } from 'lucide-react';
 import { LAB_INSTRUMENTS } from '../data/products';

@@ -1,14 +1,16 @@
-import React, { useState } from 'react';
-import { Navbar } from './components/Navbar';
-import { HeroMovara } from './components/HeroMovara';
-import { ProofMetrics } from './components/ProofMetrics';
-import { ProductSpecs } from './components/ProductSpecs';
-import { QcLabKuka } from './components/QcLabKuka';
-import { ProcessPillars } from './components/ProcessPillars';
-import { Footer } from './components/Footer';
-import { QuoteModal } from './components/QuoteModal';
+'use client';
 
-export default function App() {
+import React, { useState } from 'react';
+import { Navbar } from './Navbar';
+import { HeroMovara } from './HeroMovara';
+import { ProofMetrics } from './ProofMetrics';
+import { ProductSpecs } from './ProductSpecs';
+import { QcLabKuka } from './QcLabKuka';
+import { ProcessPillars } from './ProcessPillars';
+import { Footer } from './Footer';
+import { QuoteModal } from './QuoteModal';
+
+export function HomeClient() {
   const [quoteOpen, setQuoteOpen] = useState(false);
   const [quoteGrade, setQuoteGrade] = useState('');
 

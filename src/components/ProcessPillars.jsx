@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState } from 'react';
 import { ArrowRight, CheckCircle2, Cpu, Leaf, Shield, Target } from 'lucide-react';
 import { EXECUTION_PILLARS, SUPPLY_STEPS } from '../data/products';
