@@ -8,17 +8,22 @@ import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
 export function Footer({ onOpenQuote }) {
   return (
     <footer id="contact" className="bg-[#0E1116] text-white">
+      {/* Subtle dashed red highway line strip along the top edge of the footer */}
+      <div className="h-[3px] w-full bg-[#0E1116] relative overflow-hidden">
+        <div
+          className="absolute inset-0 opacity-90"
+          style={{
+            backgroundImage:
+              'repeating-linear-gradient(90deg, #C41E22 0px, #C41E22 28px, transparent 28px, transparent 52px)',
+          }}
+        />
+      </div>
+
       {/* Main Dark Footer Content */}
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8 pt-16 sm:pt-20 pb-10">
-        {/* Footer CTA — title + compact buttons on left, subtitle on right, no divider line */}
-        <div className="mb-14 flex flex-col lg:flex-row lg:items-end justify-between gap-8 lg:gap-12">
+        {/* Footer CTA — title + compact buttons on left, aligned subtitle on right */}
+        <div className="mb-14 flex flex-col lg:flex-row lg:items-start justify-between gap-8 lg:gap-12">
           <div className="max-w-xl">
-            <div className="flex items-center gap-2.5 mb-3">
-              <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
-              <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.2em] text-white/65 font-medium">
-                Direct Plant Desk · Karnal
-              </span>
-            </div>
             <h2 className="font-display font-semibold text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.12] tracking-[-0.025em] text-white">
               Need bitumen emulsion supply for your next highway tender?
             </h2>
@@ -46,9 +51,10 @@ export function Footer({ onOpenQuote }) {
             </div>
           </div>
 
-          <p className="text-[14px] leading-[1.6] text-[#D4D8DF] max-w-[380px] lg:ml-auto lg:text-right">
-            Request pricing for bulk tanker loads or 200L steel drums, complete with IS 8887 lab
-            test certificates.
+          <p className="text-[15px] sm:text-[15.5px] leading-[1.65] text-[#D4D8DF] max-w-[440px] lg:ml-auto lg:text-right lg:pt-1">
+            Request direct plant pricing for bulk bitumen tanker loads or 200L steel drums,
+            dispatched from Karnal with full IS 8887 lab test certificates and dependable on-site
+            scheduling.
           </p>
         </div>
 
