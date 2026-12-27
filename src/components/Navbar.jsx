@@ -26,8 +26,8 @@ export function Navbar({ onOpenQuote }) {
       <div
         className={`pointer-events-auto max-w-[1380px] mx-auto px-5 sm:px-6 py-2.5 backdrop-blur-md border flex items-center justify-between gap-6 transition-all duration-300 ${
           scrolled
-            ? 'bg-[#0E1116]/92 border-white/[0.12] shadow-[0_10px_28px_rgba(0,0,0,0.45)]'
-            : 'bg-[#0E1116]/70 border-white/[0.10] shadow-[0_4px_18px_rgba(0,0,0,0.28)]'
+            ? 'bg-[#0E1116]/95 border-white/[0.12] shadow-[0_10px_28px_rgba(0,0,0,0.45)]'
+            : 'bg-[#0E1116]/85 border-white/[0.08] shadow-[0_4px_18px_rgba(0,0,0,0.3)]'
         }`}
       >
         <a href="/" className="inline-flex items-center gap-2.5 focus:outline-none shrink-0">

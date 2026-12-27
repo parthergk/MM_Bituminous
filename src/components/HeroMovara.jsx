@@ -71,7 +71,7 @@ export function HeroMovara({ onOpenQuote }) {
           ref={bgRef}
           src="/images/hero-tanker.png"
           alt="Crimson-red bulk bitumen emulsion tanker inside architectural concrete bay"
-          className="absolute inset-x-0 -top-[6%] w-full h-[112%] object-cover object-center will-change-transform scale-[1.06] brightness-[1.18] contrast-[1.06]"
+          className="absolute inset-x-0 -top-[6%] w-full h-[112%] object-cover object-center will-change-transform scale-[1.06]"
         />
         {/* Minimal top bar scrim */}
         <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#0E1116]/75 to-transparent" />
