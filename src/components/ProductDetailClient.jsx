@@ -76,7 +76,7 @@ export function ProductDetailClient({ product }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             {/* Overview & Applications */}
             <div className="lg:col-span-5">
-              <div className="font-mono-tech text-[11px] uppercase tracking-[0.18em] text-[#0B3C78] font-semibold">
+              <div className="font-mono-tech text-[11px] uppercase tracking-[0.18em] text-[#C41E22] font-semibold">
                 Engineering Overview
               </div>
               <p className="mt-4 text-[15.5px] leading-[1.72] text-[#3F4957]">
@@ -84,7 +84,7 @@ export function ProductDetailClient({ product }) {
               </p>
 
               {/* Key parameter highlight */}
-              <div className="mt-8 p-5 bg-[#F6F7F9] border-l-4 border-[#0B3C78] flex items-center justify-between gap-4">
+              <div className="mt-8 p-5 bg-[#F6F7F9] border-l-4 border-[#0E1116] flex items-center justify-between gap-4">
                 <span className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#525D6C]">
                   {product.keyHighlight.label}
                 </span>
@@ -118,7 +118,7 @@ export function ProductDetailClient({ product }) {
                 <div className="overflow-x-auto spec-scroll border border-neutral-200">
                   <table className="w-full text-left border-collapse">
                     <thead>
-                      <tr className="bg-[#0B3C78] text-white">
+                      <tr className="bg-[#0E1116] text-white">
                         <th className="py-4 px-5 text-[13px] font-semibold tracking-[0.02em]">
                           Properties (As per {product.standard})
                         </th>
@@ -154,7 +154,7 @@ export function ProductDetailClient({ product }) {
                   />
                 </div>
                 <div className="sm:col-span-7 p-6 flex flex-col justify-center">
-                  <div className="flex items-center gap-2 text-[#0B3C78] font-mono-tech text-[10.5px] uppercase tracking-[0.14em] font-semibold">
+                  <div className="flex items-center gap-2 text-[#0E1116] font-mono-tech text-[10.5px] uppercase tracking-[0.14em] font-semibold">
                     <PackageCheck size={14} className="text-[#C41E22]" />
                     <span>Packaging &amp; Dispatch</span>
                   </div>
@@ -180,10 +180,10 @@ export function ProductDetailClient({ product }) {
                 <Link
                   key={item.id}
                   href={`/products/${item.id}`}
-                  className="group p-5 border border-neutral-200 hover:border-[#0B3C78] bg-[#F8F9FB] hover:bg-white transition-all flex flex-col justify-between min-h-[140px]"
+                  className="group p-5 border border-neutral-200 hover:border-[#0E1116] bg-[#F8F9FB] hover:bg-white transition-all flex flex-col justify-between min-h-[140px]"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="font-mono-tech text-[11px] font-semibold text-[#0B3C78] group-hover:text-[#C41E22]">
+                    <span className="font-mono-tech text-[11px] font-semibold text-[#0E1116] group-hover:text-[#C41E22]">
                       {item.code}
                     </span>
                     <ArrowRight

@@ -38,7 +38,7 @@ export function QcLabKuka() {
                       subtitle: 'G.T. Road, Garhi Multan · Karnal (Haryana)',
                     })
                   }
-                  className="mt-6 inline-flex items-center gap-2 font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#0B3C78] font-semibold hover:text-[#C41E22] transition-colors cursor-pointer"
+                  className="mt-6 inline-flex items-center gap-2 font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#0E1116] font-semibold hover:text-[#C41E22] transition-colors cursor-pointer"
                 >
                   <Maximize2 size={14} />
                   <span>Inspect Real Plant Lab Photo</span>
@@ -89,7 +89,7 @@ export function QcLabKuka() {
                     subtitle: inst.description,
                   })
                 }
-                className="group text-left bg-white p-3.5 border border-neutral-200/90 hover:border-[#0B3C78] transition-all flex flex-col cursor-pointer tech-brackets text-neutral-300 hover:text-[#C41E22]"
+                className="group text-left bg-white p-3.5 border border-neutral-200/90 hover:border-[#0E1116] transition-all flex flex-col cursor-pointer tech-brackets text-neutral-300 hover:text-[#C41E22]"
               >
                 <div className="tech-brackets-inner flex flex-col h-full text-[#11151C]">
                   <div className="relative overflow-hidden bg-[#14171C] aspect-[4/3]">

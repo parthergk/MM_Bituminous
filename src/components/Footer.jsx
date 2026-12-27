@@ -36,7 +36,7 @@ export function Footer({ onOpenQuote }) {
 
             <a
               href={`tel:${COMPANY.rawPhones[0]}`}
-              className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#0E1116] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#0B3C78] transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#0E1116] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#C41E22] transition-colors"
             >
               <Phone size={14} />
               <span>{COMPANY.phones[0]}</span>

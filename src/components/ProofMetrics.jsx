@@ -72,7 +72,7 @@ export function ProofMetrics() {
             >
               <span className="w-px h-10 bg-neutral-300" />
               <span
-                className="font-mono-tech text-[10px] font-semibold uppercase tracking-[0.26em] text-[#0B3C78]"
+                className="font-mono-tech text-[10px] font-semibold uppercase tracking-[0.26em] text-[#0E1116]/70"
                 style={{ writingMode: 'vertical-rl' }}
               >
                 <span className="text-[#C41E22] mb-2 inline-block">×</span>

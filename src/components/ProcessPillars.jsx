@@ -16,7 +16,7 @@ export function ProcessPillars({ onOpenQuote }) {
         {/* Execution Pillars Grid (Roofora 4-card rhythm adapted to MM Navy) */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
-            <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#0B3C78] font-semibold">
+            <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C41E22] font-semibold">
               Execution Standards
             </div>
             <h2 className="mt-2 font-display font-semibold text-[clamp(1.85rem,3.2vw,2.75rem)] leading-[1.12] tracking-[-0.025em] text-[#0E1116]">
@@ -38,14 +38,14 @@ export function ProcessPillars({ onOpenQuote }) {
                 key={pillar.number}
                 className={`p-7 border transition-colors flex flex-col justify-between min-h-[250px] ${
                   featured
-                    ? 'bg-[#0B3C78] text-white border-[#0B3C78]'
-                    : 'bg-[#F8F9FB] text-[#11151C] border-neutral-200 hover:border-[#0B3C78]/40'
+                    ? 'bg-[#0E1116] text-white border-[#0E1116]'
+                    : 'bg-[#F8F9FB] text-[#11151C] border-neutral-200 hover:border-[#0E1116]/40'
                 }`}
               >
                 <div className="flex items-center justify-between">
                   <div
                     className={`w-10 h-10 flex items-center justify-center ${
-                      featured ? 'bg-white/15 text-[#F2B705]' : 'bg-[#0B3C78]/8 text-[#0B3C78]'
+                      featured ? 'bg-white/15 text-[#F2B705]' : 'bg-[#0E1116]/6 text-[#0E1116]'
                     }`}
                   >
                     <Icon size={19} />
@@ -100,7 +100,7 @@ export function ProcessPillars({ onOpenQuote }) {
                       type="button"
                       onClick={() => setActiveStep(idx)}
                       className={`w-full text-left py-4 px-2 flex items-center justify-between gap-4 transition-colors cursor-pointer ${
-                        active ? 'text-[#0B3C78]' : 'text-[#525D6C] hover:text-[#0E1116]'
+                        active ? 'text-[#0E1116]' : 'text-[#525D6C] hover:text-[#0E1116]'
                       }`}
                     >
                       <div className="flex items-center gap-4">
@@ -143,7 +143,7 @@ export function ProcessPillars({ onOpenQuote }) {
                 <div className="grid grid-cols-1 md:grid-cols-12">
                   <div className="md:col-span-6 p-7 sm:p-9 flex flex-col justify-between min-h-[280px]">
                     <div>
-                      <div className="inline-flex items-center gap-2 font-mono-tech text-[10.5px] uppercase tracking-[0.16em] text-[#0B3C78] font-semibold">
+                      <div className="inline-flex items-center gap-2 font-mono-tech text-[10.5px] uppercase tracking-[0.16em] text-[#0E1116] font-semibold">
                         <CheckCircle2 size={14} className="text-[#C41E22]" />
                         <span>Stage {current.step} of 04</span>
                       </div>

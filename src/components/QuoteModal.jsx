@@ -74,7 +74,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
 
         {submitted ? (
           <div className="p-7 sm:p-8 text-center">
-            <div className="w-12 h-12 rounded-full bg-[#0B3C78]/10 text-[#0B3C78] flex items-center justify-center mx-auto">
+            <div className="w-12 h-12 rounded-full bg-[#0E1116]/8 text-[#0E1116] flex items-center justify-center mx-auto">
               <CheckCircle2 size={26} />
             </div>
             <h4 className="mt-4 font-display text-2xl font-semibold text-[#0E1116]">
@@ -96,7 +96,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
               </a>
               <a
                 href={`tel:${COMPANY.rawPhones[0]}`}
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#0E1116] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#0B3C78] transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#0E1116] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#C41E22] transition-colors"
               >
                 <Phone size={15} />
                 <span>Call {COMPANY.phones[0]}</span>
@@ -113,7 +113,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                 <select
                   value={form.grade}
                   onChange={(e) => setForm({ ...form, grade: e.target.value })}
-                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0B3C78] bg-white"
+                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116] bg-white"
                 >
                   {EMULSION_PRODUCTS.map((p) => (
                     <option key={p.id} value={p.name}>
@@ -130,7 +130,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                 <select
                   value={form.packaging}
                   onChange={(e) => setForm({ ...form, packaging: e.target.value })}
-                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0B3C78] bg-white"
+                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116] bg-white"
                 >
                   <option>Bulk Bitumen Tanker</option>
                   <option>200L Steel Drums</option>
@@ -150,7 +150,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                   value={form.quantity}
                   onChange={(e) => setForm({ ...form, quantity: e.target.value })}
                   placeholder="e.g. 25 MT / 120 Drums"
-                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0B3C78]"
+                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116]"
                 />
               </label>
 
@@ -164,7 +164,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                   value={form.location}
                   onChange={(e) => setForm({ ...form, location: e.target.value })}
                   placeholder="City / Highway Project"
-                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0B3C78]"
+                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116]"
                 />
               </label>
             </div>
@@ -180,7 +180,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
                   placeholder="Full Name"
-                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0B3C78]"
+                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116]"
                 />
               </label>
 
@@ -194,7 +194,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                   value={form.phone}
                   onChange={(e) => setForm({ ...form, phone: e.target.value })}
                   placeholder="+91 XXXXX XXXXX"
-                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0B3C78]"
+                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116]"
                 />
               </label>
             </div>
@@ -208,7 +208,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                 value={form.company}
                 onChange={(e) => setForm({ ...form, company: e.target.value })}
                 placeholder="Company or Agency (Optional)"
-                className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0B3C78]"
+                className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116]"
               />
             </label>
 
@@ -221,7 +221,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                 value={form.notes}
                 onChange={(e) => setForm({ ...form, notes: e.target.value })}
                 placeholder="Any specific testing report or dispatch schedule requirement..."
-                className="mt-1.5 w-full border border-neutral-300 px-3 py-2 text-[13.5px] focus:outline-none focus:border-[#0B3C78] resize-none"
+                className="mt-1.5 w-full border border-neutral-300 px-3 py-2 text-[13.5px] focus:outline-none focus:border-[#0E1116] resize-none"
               />
             </label>
 
