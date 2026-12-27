@@ -1,5 +1,6 @@
 import React from 'react';
 import { COMPANY, PROOF_METRICS } from '../data/products';
+import { ScrollRevealHeading } from './ScrollRevealHeading';
 
 export function ProofMetrics() {
   return (
@@ -50,14 +51,12 @@ export function ProofMetrics() {
           {/* Right editorial column with hairline divider & vertical rail */}
           <div className="lg:col-span-7 lg:pl-14 lg:border-l border-neutral-200 flex items-center justify-between gap-8 lg:gap-12">
             <div className="max-w-[600px]">
-              <h2 className="font-display text-[clamp(1.4rem,2.15vw,1.95rem)] leading-[1.28] tracking-[-0.02em] font-medium text-[#525D6C]">
-                Built for highway infrastructure that cannot afford batch variance.{' '}
-                <span className="text-[#0E1116] font-semibold">
-                  Every metric ton of {COMPANY.trademark}
-                </span>{' '}
-                is processed inside our automated Karnal facility for thermal stability, clean
-                adhesion, and dependable field performance.
-              </h2>
+              <ScrollRevealHeading
+                before="Built for highway infrastructure that cannot afford batch variance."
+                highlight={`Every metric ton of ${COMPANY.trademark}`}
+                after="is processed inside our automated Karnal facility for thermal stability, clean adhesion, and dependable field performance."
+                className="font-display text-[clamp(1.5rem,2.35vw,2.125rem)] leading-[1.26] tracking-[-0.02em] font-medium"
+              />
 
               <p className="mt-6 text-[14.5px] sm:text-[15px] leading-[1.7] text-[#7A8494] max-w-[540px]">
                 Formulated under ISO 9001 and BIS IS 8887 norms, our Karnal plant delivers
