@@ -4,10 +4,10 @@ import React, { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 
 const NAV_LINKS = [
-  { label: 'Products', href: '#products' },
-  { label: 'Process', href: '#process' },
-  { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Products', href: '/#products' },
+  { label: 'Process', href: '/#process' },
+  { label: 'About', href: '/#about' },
+  { label: 'Contact', href: '/#contact' },
 ];
 
 export function Navbar({ onOpenQuote }) {
@@ -30,7 +30,7 @@ export function Navbar({ onOpenQuote }) {
             : 'bg-[#141517]/70 border-white/[0.10] shadow-[0_4px_18px_rgba(0,0,0,0.28)]'
         }`}
       >
-        <a href="#top" className="inline-flex items-center gap-2.5 focus:outline-none shrink-0">
+        <a href="/" className="inline-flex items-center gap-2.5 focus:outline-none shrink-0">
           <img
             src="/images/MM roadmark.png"
             alt="MM Bituminous Products"

@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Link from 'next/link';
 import { ArrowRight, Download, Mail, MapPin, Phone } from 'lucide-react';
 import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
 
@@ -98,22 +99,22 @@ export function Footer({ onOpenQuote }) {
             </div>
             <ul className="space-y-2.5 text-[13.5px] text-white/75">
               <li>
-                <a href="#about" className="hover:text-white transition-colors">
+                <a href="/#about" className="hover:text-white transition-colors">
                   About Us
                 </a>
               </li>
               <li>
-                <a href="#products" className="hover:text-white transition-colors">
+                <a href="/#products" className="hover:text-white transition-colors">
                   Product Grades
                 </a>
               </li>
               <li>
-                <a href="#lab" className="hover:text-white transition-colors">
+                <a href="/#lab" className="hover:text-white transition-colors">
                   QC Laboratory
                 </a>
               </li>
               <li>
-                <a href="#process" className="hover:text-white transition-colors">
+                <a href="/#process" className="hover:text-white transition-colors">
                   Supply Workflow
                 </a>
               </li>
@@ -128,13 +129,12 @@ export function Footer({ onOpenQuote }) {
             <ul className="space-y-2.5 text-[13.5px] text-white/75">
               {EMULSION_PRODUCTS.map((p) => (
                 <li key={p.id}>
-                  <button
-                    type="button"
-                    onClick={() => onOpenQuote(p.name)}
-                    className="hover:text-[#F2B705] transition-colors cursor-pointer"
+                  <Link
+                    href={`/products/${p.id}`}
+                    className="hover:text-[#F2B705] transition-colors"
                   >
                     {p.name} ({p.standard})
-                  </button>
+                  </Link>
                 </li>
               ))}
             </ul>
