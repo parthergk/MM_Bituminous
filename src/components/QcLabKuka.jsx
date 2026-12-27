@@ -11,7 +11,7 @@ export function QcLabKuka() {
     <section id="lab" className="bg-[#EFEFEF] text-[#0E1116] py-20 sm:py-26 border-b border-neutral-300/70">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
         {/* KUKA-inspired minimalist precision engineering hero card */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pb-14 border-b border-neutral-300">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pb-12 border-b border-neutral-300/60">
           <div className="lg:col-span-5">
             <div className="tech-brackets text-[#9AA3AF] p-6 sm:p-8 bg-[#EFEFEF]">
               <div className="tech-brackets-inner">
@@ -62,19 +62,12 @@ export function QcLabKuka() {
         </div>
 
         {/* Authentic 4-Instrument Grid framed with KUKA corner brackets */}
-        <div className="mt-12">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-            <div>
-              <div className="font-mono-tech text-[10.5px] uppercase tracking-[0.18em] text-[#525D6C]">
-                Actual Plant Instrumentation
-              </div>
-              <h3 className="mt-1 font-display text-xl sm:text-2xl font-semibold text-[#0E1116]">
-                4 calibrated testing stations backing every tanker load.
-              </h3>
-            </div>
-            <div className="font-mono-tech text-[11px] text-[#525D6C]">
-              Click any station to enlarge
-            </div>
+        <div className="mt-10">
+          <div className="flex items-center gap-2.5 mb-7">
+            <span className="w-1.5 h-1.5 bg-[#C41E22] inline-block shrink-0" />
+            <span className="font-mono-tech text-[10.5px] uppercase tracking-[0.18em] text-[#525D6C]">
+              Actual Plant Instrumentation · 04 Calibrated Stations
+            </span>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -89,10 +82,10 @@ export function QcLabKuka() {
                     subtitle: inst.description,
                   })
                 }
-                className="group text-left bg-[#E4E5E7] p-3.5 border border-neutral-300/80 hover:border-[#0E1116] transition-all flex flex-col cursor-pointer tech-brackets text-neutral-400 hover:text-[#C41E22]"
+                className="group text-left bg-[#E4E5E7] p-3.5 transition-colors flex flex-col cursor-pointer tech-brackets text-[#0E1116]/30 hover:text-[#C41E22]"
               >
                 <div className="tech-brackets-inner flex flex-col h-full text-[#0E1116]">
-                  <div className="relative overflow-hidden bg-[#14171C] aspect-[4/3]">
+                  <div className="relative overflow-hidden bg-[#0E1116] aspect-[4/3]">
                     <img
                       src={inst.image}
                       alt={`${inst.name} ${inst.subtitle} inside MM Bituminous testing lab`}
