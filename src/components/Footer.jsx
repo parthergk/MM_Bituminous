@@ -8,56 +8,47 @@ import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
 export function Footer({ onOpenQuote }) {
   return (
     <footer id="contact" className="bg-[#0E1116] text-white">
-      {/* Crisp Pre-Footer Conversion Band */}
-      <div className="bg-[#E4E5E7] text-[#0E1116] border-t border-neutral-300/80">
-        <div className="max-w-[1380px] mx-auto px-5 sm:px-8 py-14 sm:py-18 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
-          <div className="max-w-xl">
-            <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C41E22] font-semibold">
+      {/* Main Dark Footer Content */}
+      <div className="max-w-[1380px] mx-auto px-5 sm:px-8 pt-16 sm:pt-20 pb-10">
+        {/* Stacked CTA inside the footer — compact navbar-scale buttons below title, no divider line */}
+        <div className="max-w-xl mb-14">
+          <div className="flex items-center gap-2.5 mb-3">
+            <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
+            <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.2em] text-white/65 font-medium">
               Direct Plant Desk · Karnal
-            </div>
-            <h2 className="mt-2 font-display font-semibold text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.12] tracking-[-0.025em] text-[#0E1116]">
-              Need bitumen emulsion supply for your next highway tender?
-            </h2>
-            <p className="mt-2.5 text-[14.5px] text-[#525D6C]">
-              Request pricing for bulk tanker loads or 200L steel drums, complete with IS 8887 lab
-              test certificates.
-            </p>
+            </span>
           </div>
+          <h2 className="font-display font-semibold text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.12] tracking-[-0.025em] text-white">
+            Need bitumen emulsion supply for your next highway tender?
+          </h2>
+          <p className="mt-2.5 text-[14px] text-[#D4D8DF]">
+            Request pricing for bulk tanker loads or 200L steel drums, complete with IS 8887 lab
+            test certificates.
+          </p>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="mt-6 flex flex-wrap items-center gap-3">
             <button
               type="button"
               onClick={() => onOpenQuote()}
-              className="inline-flex items-center gap-2.5 px-7 py-3.5 bg-[#C41E22] text-white text-[12.5px] font-semibold uppercase tracking-[0.07em] hover:bg-[#A5161A] transition-colors cursor-pointer"
+              className="group inline-flex items-center justify-center gap-2 px-4 py-1.5 bg-[#EFEFEF] text-[#0E1116] text-[12px] sm:text-[12.5px] font-semibold tracking-[0.01em] hover:bg-[#C41E22] hover:text-[#EFEFEF] transition-colors cursor-pointer whitespace-nowrap"
             >
               <span>Request a Quote</span>
-              <ArrowRight size={15} />
+              <ArrowRight
+                size={13}
+                className="group-hover:translate-x-0.5 transition-transform"
+              />
             </button>
 
             <a
               href={`tel:${COMPANY.rawPhones[0]}`}
-              className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#0E1116] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#C41E22] transition-colors"
+              className="inline-flex items-center justify-center gap-1.5 px-4 py-1.5 border border-white/25 text-white text-[12px] sm:text-[12.5px] font-medium hover:border-[#C41E22] hover:text-[#EFEFEF] transition-colors whitespace-nowrap"
             >
-              <Phone size={14} />
+              <Phone size={12} className="text-[#C41E22]" />
               <span>{COMPANY.phones[0]}</span>
             </a>
           </div>
         </div>
-      </div>
 
-      {/* Subtle highway dashed centerline accent */}
-      <div className="h-[3px] w-full bg-[#1C2129] relative overflow-hidden">
-        <div
-          className="absolute inset-0 opacity-85"
-          style={{
-            backgroundImage:
-              'repeating-linear-gradient(90deg, #C41E22 0px, #C41E22 28px, transparent 28px, transparent 52px)',
-          }}
-        />
-      </div>
-
-      {/* Main Dark Footer Content */}
-      <div className="max-w-[1380px] mx-auto px-5 sm:px-8 pt-16 pb-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-14 border-b border-white/10">
           {/* Plant Details */}
           <div className="lg:col-span-5 space-y-5">
