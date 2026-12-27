@@ -98,7 +98,7 @@ export function HeroMovara({ onOpenQuote }) {
       <div className="pointer-events-none absolute inset-x-0 top-[42%] -translate-y-1/2 z-10 w-full px-3 sm:px-6 lg:px-8">
         <div className="max-w-[1380px] mx-auto px-5 sm:px-6 flex items-center justify-end">
           <div className="pointer-events-auto inline-flex items-center gap-2 px-3 py-1.5 bg-[#0E1116]/70 border border-white/15 backdrop-blur-xs">
-            <span className="w-1.5 h-1.5 bg-[#F2B705]" />
+            <span className="w-1.5 h-1.5 bg-[#C41E22]" />
             <span className="font-mono-tech text-[10.5px] uppercase tracking-[0.15em] text-white/85">
               Karnal, Haryana · 100+ MT/Day Plant
             </span>

@@ -27,7 +27,7 @@ export function Navbar({ onOpenQuote }) {
         className={`pointer-events-auto max-w-[1380px] mx-auto px-5 sm:px-6 py-2.5 backdrop-blur-md border flex items-center justify-between gap-6 transition-all duration-300 ${
           scrolled
             ? 'bg-[#0E1116]/92 border-white/[0.12] shadow-[0_10px_28px_rgba(0,0,0,0.45)]'
-            : 'bg-[#141517]/70 border-white/[0.10] shadow-[0_4px_18px_rgba(0,0,0,0.28)]'
+            : 'bg-[#0E1116]/70 border-white/[0.10] shadow-[0_4px_18px_rgba(0,0,0,0.28)]'
         }`}
       >
         <a href="/" className="inline-flex items-center gap-2.5 focus:outline-none shrink-0">
@@ -36,7 +36,7 @@ export function Navbar({ onOpenQuote }) {
             alt="MM Bituminous Products"
             className="h-5 sm:h-6 w-auto object-contain"
           />
-          <span className="font-display font-semibold uppercase tracking-[0.06em] text-[15.5px] sm:text-[17px] text-[#F5F6F1] leading-none">
+          <span className="font-display font-semibold uppercase tracking-[0.06em] text-[15.5px] sm:text-[17px] text-[#EFEFEF] leading-none">
             BITUMINOUS
           </span>
         </a>
@@ -57,7 +57,7 @@ export function Navbar({ onOpenQuote }) {
           <button
             type="button"
             onClick={() => onOpenQuote()}
-            className="hidden sm:inline-flex items-center justify-center px-4 py-1.5 bg-white text-[#121011] text-[12px] sm:text-[12.5px] font-semibold tracking-[0.01em] hover:bg-neutral-200 transition-colors cursor-pointer whitespace-nowrap"
+            className="hidden sm:inline-flex items-center justify-center px-4 py-1.5 bg-[#EFEFEF] text-[#0E1116] text-[12px] sm:text-[12.5px] font-semibold tracking-[0.01em] hover:bg-[#D4D8DF] transition-colors cursor-pointer whitespace-nowrap"
           >
             Request a Quote
           </button>
@@ -92,7 +92,7 @@ export function Navbar({ onOpenQuote }) {
               setMobileOpen(false);
               onOpenQuote();
             }}
-            className="mt-1 w-full py-2 bg-white text-[#121011] text-[12px] font-semibold"
+            className="mt-1 w-full py-2 bg-[#EFEFEF] text-[#0E1116] text-[12px] font-semibold"
           >
             Request a Quote
           </button>

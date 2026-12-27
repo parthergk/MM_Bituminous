@@ -4,10 +4,10 @@ import { ScrollRevealHeading } from './ScrollRevealHeading';
 
 export function ProofMetrics() {
   return (
-    <section id="about" className="bg-white text-[#11151C] border-b border-neutral-200">
+    <section id="about" className="bg-[#EFEFEF] text-[#0E1116] border-b border-neutral-300/70">
       {/* Roofora-inspired oversized KPI proof strip */}
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.05fr_1.05fr_1.4fr_0.75fr] divide-y sm:divide-y-0 lg:divide-x divide-neutral-200 border-b border-neutral-200">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.05fr_1.05fr_1.4fr_0.75fr] divide-y sm:divide-y-0 lg:divide-x divide-neutral-300/80 border-b border-neutral-300/80">
           {PROOF_METRICS.map((metric, idx) => (
             <div
               key={metric.label}
@@ -27,7 +27,7 @@ export function ProofMetrics() {
                   {metric.unit}
                 </span>
               </div>
-              <p className="mt-3 text-[13.5px] font-semibold text-[#11151C]">{metric.label}</p>
+              <p className="mt-3 text-[13.5px] font-semibold text-[#0E1116]">{metric.label}</p>
               <p className="mt-0.5 text-[12.5px] text-[#525D6C]">{metric.note}</p>
             </div>
           ))}
@@ -49,7 +49,7 @@ export function ProofMetrics() {
           </div>
 
           {/* Right editorial column with hairline divider & vertical rail */}
-          <div className="lg:col-span-7 lg:pl-14 lg:border-l border-neutral-200 flex items-center justify-between gap-8 lg:gap-12">
+          <div className="lg:col-span-7 lg:pl-14 lg:border-l border-neutral-300/80 flex items-center justify-between gap-8 lg:gap-12">
             <div className="max-w-[600px]">
               <ScrollRevealHeading
                 before="Built for highway infrastructure that cannot afford batch variance."
@@ -58,7 +58,7 @@ export function ProofMetrics() {
                 className="font-display text-[clamp(1.5rem,2.35vw,2.125rem)] leading-[1.26] tracking-[-0.02em] font-medium"
               />
 
-              <p className="mt-6 text-[14.5px] sm:text-[15px] leading-[1.7] text-[#7A8494] max-w-[540px]">
+              <p className="mt-6 text-[14.5px] sm:text-[15px] leading-[1.7] text-[#525D6C] max-w-[540px]">
                 Formulated under ISO 9001 and BIS IS 8887 norms, our Karnal plant delivers
                 100+ MT/day of lab-verified emulsion for national highways, PWD, and PMGSY
                 works built to last.

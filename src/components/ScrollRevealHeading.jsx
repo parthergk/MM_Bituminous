@@ -2,16 +2,10 @@
 
 import React, { useEffect, useRef } from 'react';
 
-// Start (low-contrast slate #8A94A3) -> End (deep asphalt black #0E1116)
-const START_RGB = [138, 148, 163];
-const END_RGB = [14, 17, 22];
-
-function lerpColor(t) {
+// Pure #0E1116 opacity progression (0.32 -> 1.0) so zero extra slate hex is needed
+function opacityFor(t) {
   const clamped = Math.max(0, Math.min(1, t));
-  const r = Math.round(START_RGB[0] + (END_RGB[0] - START_RGB[0]) * clamped);
-  const g = Math.round(START_RGB[1] + (END_RGB[1] - START_RGB[1]) * clamped);
-  const b = Math.round(START_RGB[2] + (END_RGB[2] - START_RGB[2]) * clamped);
-  return `rgb(${r}, ${g}, ${b})`;
+  return (0.32 + clamped * 0.68).toFixed(3);
 }
 
 export function ScrollRevealHeading({ before, highlight, after, className = '' }) {
@@ -26,7 +20,7 @@ export function ScrollRevealHeading({ before, highlight, after, className = '' }
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reducedMotion) {
       wordRefs.current.forEach((el) => {
-        if (el) el.style.color = 'rgb(14, 17, 22)';
+        if (el) el.style.opacity = '1';
       });
       return;
     }
@@ -52,7 +46,7 @@ export function ScrollRevealHeading({ before, highlight, after, className = '' }
       wordRefs.current.forEach((wordEl, idx) => {
         if (!wordEl) return;
         const localT = position - idx;
-        wordEl.style.color = lerpColor(localT);
+        wordEl.style.opacity = opacityFor(localT);
       });
 
       rafId = null;
@@ -83,7 +77,7 @@ export function ScrollRevealHeading({ before, highlight, after, className = '' }
           ref={(el) => {
             wordRefs.current[idx] = el;
           }}
-          style={{ color: 'rgb(138, 148, 163)' }}
+          style={{ color: '#0E1116', opacity: 0.32 }}
         >
           {word}{' '}
         </span>
@@ -97,7 +91,7 @@ export function ScrollRevealHeading({ before, highlight, after, className = '' }
             ref={(el) => {
               wordRefs.current[refIdx] = el;
             }}
-            style={{ color: 'rgb(138, 148, 163)' }}
+            style={{ color: '#0E1116', opacity: 0.32 }}
           >
             {word}
             {idx < afterWords.length - 1 ? ' ' : ''}

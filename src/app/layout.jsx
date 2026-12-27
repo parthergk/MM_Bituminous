@@ -31,7 +31,7 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`scroll-smooth ${spaceGrotesk.variable} ${inter.variable} ${ibmPlexMono.variable}`}
     >
-      <body className="bg-[#0E1116] text-[#11151C] antialiased selection:bg-[#C41E22] selection:text-white">
+      <body className="bg-[#0E1116] text-[#0E1116] antialiased selection:bg-[#C41E22] selection:text-[#EFEFEF]">
         {children}
       </body>
     </html>

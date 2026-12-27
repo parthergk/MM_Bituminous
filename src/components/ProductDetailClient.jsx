@@ -13,7 +13,7 @@ export function ProductDetailClient({ product }) {
   const otherProducts = EMULSION_PRODUCTS.filter((p) => p.id !== product.id);
 
   return (
-    <div className="min-h-screen bg-[#0E1116] text-[#11151C]">
+    <div className="min-h-screen bg-[#0E1116] text-[#0E1116]">
       <Navbar onOpenQuote={() => setQuoteOpen(true)} />
 
       {/* Dark asphalt product header */}
@@ -51,7 +51,7 @@ export function ProductDetailClient({ product }) {
               <button
                 type="button"
                 onClick={() => setQuoteOpen(true)}
-                className="inline-flex items-center gap-2.5 px-6 py-3 bg-white text-[#0E1116] text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#C41E22] hover:text-white transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2.5 px-6 py-3 bg-[#EFEFEF] text-[#0E1116] text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#C41E22] hover:text-[#EFEFEF] transition-colors cursor-pointer"
               >
                 <span>Request Quote</span>
                 <ArrowRight size={15} />
@@ -71,7 +71,7 @@ export function ProductDetailClient({ product }) {
       </section>
 
       {/* Main Engineering Detail Canvas */}
-      <main className="bg-white text-[#11151C] py-16 sm:py-22">
+      <main className="bg-[#EFEFEF] text-[#0E1116] py-16 sm:py-22">
         <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             {/* Overview & Applications */}
@@ -84,7 +84,7 @@ export function ProductDetailClient({ product }) {
               </p>
 
               {/* Key parameter highlight */}
-              <div className="mt-8 p-5 bg-[#F6F7F9] border-l-4 border-[#0E1116] flex items-center justify-between gap-4">
+              <div className="mt-8 p-5 bg-[#E4E5E7] border-l-4 border-[#0E1116] flex items-center justify-between gap-4">
                 <span className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#525D6C]">
                   {product.keyHighlight.label}
                 </span>
@@ -100,7 +100,7 @@ export function ProductDetailClient({ product }) {
                 </div>
                 <ul className="space-y-3">
                   {product.idealFor.map((use) => (
-                    <li key={use} className="flex items-start gap-3 text-[14.5px] text-[#11151C]">
+                    <li key={use} className="flex items-start gap-3 text-[14.5px] text-[#0E1116]">
                       <Check size={16} className="text-[#C41E22] shrink-0 mt-1" />
                       <span>{use}</span>
                     </li>
@@ -131,7 +131,7 @@ export function ProductDetailClient({ product }) {
                       {product.specs.map((row, idx) => (
                         <tr
                           key={row.property}
-                          className={idx % 2 === 1 ? 'bg-[#F8F9FB]' : 'bg-white'}
+                          className={idx % 2 === 1 ? 'bg-[#E4E5E7]' : 'bg-[#EFEFEF]'}
                         >
                           <td className="py-4 px-5 text-[14px] text-[#222934]">{row.property}</td>
                           <td className="py-4 px-5 text-[14px] font-mono-tech font-semibold text-[#0E1116] text-right whitespace-nowrap">
@@ -145,7 +145,7 @@ export function ProductDetailClient({ product }) {
               </div>
 
               {/* Packaging Card */}
-              <div className="grid grid-cols-1 sm:grid-cols-12 bg-[#F6F7F9] border border-neutral-200 overflow-hidden">
+              <div className="grid grid-cols-1 sm:grid-cols-12 bg-[#E4E5E7] border border-neutral-300/80 overflow-hidden">
                 <div className="sm:col-span-5">
                   <img
                     src="/images/emulsion-drums.jpg"
@@ -180,7 +180,7 @@ export function ProductDetailClient({ product }) {
                 <Link
                   key={item.id}
                   href={`/products/${item.id}`}
-                  className="group p-5 border border-neutral-200 hover:border-[#0E1116] bg-[#F8F9FB] hover:bg-white transition-all flex flex-col justify-between min-h-[140px]"
+                  className="group p-5 border border-neutral-300/80 hover:border-[#0E1116] bg-[#E4E5E7] hover:bg-[#EFEFEF] transition-all flex flex-col justify-between min-h-[140px]"
                 >
                   <div className="flex items-center justify-between">
                     <span className="font-mono-tech text-[11px] font-semibold text-[#0E1116] group-hover:text-[#C41E22]">
@@ -195,7 +195,7 @@ export function ProductDetailClient({ product }) {
                     <div className="font-display font-semibold text-[17px] text-[#0E1116]">
                       {item.name}
                     </div>
-                    <div className="text-[12px] text-[#647080] mt-0.5">{item.standard}</div>
+                    <div className="text-[12px] text-[#525D6C] mt-0.5">{item.standard}</div>
                   </div>
                 </Link>
               ))}

@@ -133,7 +133,7 @@ export function ProductSpecs() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-0 items-stretch">
             {/* Left: pinned cross-fading industrial visual */}
             <div className="lg:col-span-5 lg:pr-12 flex flex-col justify-between">
-              <div className="relative w-full overflow-hidden bg-[#14181F] aspect-[4/3]">
+              <div className="relative w-full overflow-hidden bg-[#0E1116] aspect-[4/3]">
                 {EMULSION_PRODUCTS.map((item, idx) => {
                   const media = GRADE_MEDIA[item.id] || GRADE_MEDIA['ss-1'];
                   const isActive = idx === activeIndex;
@@ -162,7 +162,7 @@ export function ProductSpecs() {
                     </div>
                   </div>
                   <div className="text-right">
-                    <div className="font-display font-semibold text-[17px] text-[#F2B705] leading-tight">
+                    <div className="font-display font-semibold text-[17px] text-[#C41E22] leading-tight">
                       {activeProduct.keyHighlight.value}
                     </div>
                     <div className="font-mono-tech text-[9.5px] uppercase tracking-[0.14em] text-white/65 mt-0.5">
@@ -275,7 +275,7 @@ export function ProductSpecs() {
                   </span>
                   <Link
                     href={`/products/${activeProduct.id}`}
-                    className="inline-flex items-center gap-2 text-white/90 hover:text-[#F2B705] transition-colors font-medium shrink-0"
+                    className="inline-flex items-center gap-2 text-white/90 hover:text-[#C41E22] transition-colors font-medium shrink-0"
                   >
                     <span>Open {activeProduct.shortName}</span>
                     <ArrowRight size={14} className="text-[#C41E22]" />

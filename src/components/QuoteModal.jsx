@@ -50,12 +50,12 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
       aria-label="Request a Quote"
     >
       <div
-        className="bg-white text-[#11151C] w-full max-w-xl shadow-2xl max-h-[92vh] overflow-y-auto"
+        className="bg-[#EFEFEF] text-[#0E1116] w-full max-w-xl shadow-2xl max-h-[92vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="bg-[#0E1116] text-white px-6 py-5 flex items-start justify-between gap-4 border-b-[3px] border-[#C41E22]">
           <div>
-            <div className="font-mono-tech text-[10px] uppercase tracking-[0.18em] text-[#F2B705]">
+            <div className="font-mono-tech text-[10px] uppercase tracking-[0.18em] text-[#D4D8DF]">
               Direct Factory RFQ
             </div>
             <h3 className="font-display text-xl font-semibold mt-1">
@@ -113,7 +113,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                 <select
                   value={form.grade}
                   onChange={(e) => setForm({ ...form, grade: e.target.value })}
-                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116] bg-white"
+                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116] bg-[#EFEFEF]"
                 >
                   {EMULSION_PRODUCTS.map((p) => (
                     <option key={p.id} value={p.name}>
@@ -130,7 +130,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                 <select
                   value={form.packaging}
                   onChange={(e) => setForm({ ...form, packaging: e.target.value })}
-                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116] bg-white"
+                  className="mt-1.5 w-full border border-neutral-300 px-3 py-2.5 text-[13.5px] focus:outline-none focus:border-[#0E1116] bg-[#EFEFEF]"
                 >
                   <option>Bulk Bitumen Tanker</option>
                   <option>200L Steel Drums</option>

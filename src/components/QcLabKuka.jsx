@@ -8,7 +8,7 @@ export function QcLabKuka() {
   const [selectedImage, setSelectedImage] = useState(null);
 
   return (
-    <section id="lab" className="bg-[#EFEFEF] text-[#11151C] py-20 sm:py-26 border-b border-neutral-300/70">
+    <section id="lab" className="bg-[#EFEFEF] text-[#0E1116] py-20 sm:py-26 border-b border-neutral-300/70">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
         {/* KUKA-inspired minimalist precision engineering hero card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pb-14 border-b border-neutral-300">
@@ -23,7 +23,7 @@ export function QcLabKuka() {
                   <br />
                   Verified.
                 </h2>
-                <p className="mt-4 text-[14.5px] leading-[1.68] text-[#4B5563]">
+                <p className="mt-4 text-[14.5px] leading-[1.68] text-[#525D6C]">
                   To guarantee zero-deviation batch fidelity, our factory operates a certified,
                   instrument-mapped analytical testing laboratory monitoring viscosity, softening
                   point, penetration, and thermal aging on every dispatch.
@@ -54,7 +54,7 @@ export function QcLabKuka() {
                 alt="Precision brushed steel digital rotary viscometer testing glossy black bitumen emulsion in a studio lab setup"
                 className="w-full aspect-[16/9] object-cover object-center"
               />
-              <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-xs px-3 py-1.5 font-mono-tech text-[10px] uppercase tracking-[0.16em] text-[#0E1116] border border-neutral-200">
+              <div className="absolute top-4 right-4 bg-[#EFEFEF]/90 backdrop-blur-xs px-3 py-1.5 font-mono-tech text-[10px] uppercase tracking-[0.16em] text-[#0E1116] border border-neutral-300/80">
                 Calibrated Daily · Zero Variance
               </div>
             </div>
@@ -89,9 +89,9 @@ export function QcLabKuka() {
                     subtitle: inst.description,
                   })
                 }
-                className="group text-left bg-white p-3.5 border border-neutral-200/90 hover:border-[#0E1116] transition-all flex flex-col cursor-pointer tech-brackets text-neutral-300 hover:text-[#C41E22]"
+                className="group text-left bg-[#E4E5E7] p-3.5 border border-neutral-300/80 hover:border-[#0E1116] transition-all flex flex-col cursor-pointer tech-brackets text-neutral-400 hover:text-[#C41E22]"
               >
-                <div className="tech-brackets-inner flex flex-col h-full text-[#11151C]">
+                <div className="tech-brackets-inner flex flex-col h-full text-[#0E1116]">
                   <div className="relative overflow-hidden bg-[#14171C] aspect-[4/3]">
                     <img
                       src={inst.image}
@@ -134,7 +134,7 @@ export function QcLabKuka() {
           aria-label={selectedImage.title}
         >
           <div
-            className="bg-white max-w-3xl w-full p-4 sm:p-6 shadow-2xl relative"
+            className="bg-[#EFEFEF] max-w-3xl w-full p-4 sm:p-6 shadow-2xl relative"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-4 pb-4 border-b border-neutral-200">

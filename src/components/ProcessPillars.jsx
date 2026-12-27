@@ -11,7 +11,7 @@ export function ProcessPillars({ onOpenQuote }) {
   const current = SUPPLY_STEPS[activeStep];
 
   return (
-    <section id="process" className="bg-white text-[#11151C] py-20 sm:py-26">
+    <section id="process" className="bg-[#EFEFEF] text-[#0E1116] py-20 sm:py-26">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
         {/* Execution Pillars Grid (Roofora 4-card rhythm adapted to MM Navy) */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
@@ -39,13 +39,13 @@ export function ProcessPillars({ onOpenQuote }) {
                 className={`p-7 border transition-colors flex flex-col justify-between min-h-[250px] ${
                   featured
                     ? 'bg-[#0E1116] text-white border-[#0E1116]'
-                    : 'bg-[#F8F9FB] text-[#11151C] border-neutral-200 hover:border-[#0E1116]/40'
+                    : 'bg-[#E4E5E7] text-[#0E1116] border-neutral-300/80 hover:border-[#0E1116]/40'
                 }`}
               >
                 <div className="flex items-center justify-between">
                   <div
                     className={`w-10 h-10 flex items-center justify-center ${
-                      featured ? 'bg-white/15 text-[#F2B705]' : 'bg-[#0E1116]/6 text-[#0E1116]'
+                      featured ? 'bg-white/15 text-[#C41E22]' : 'bg-[#0E1116]/8 text-[#0E1116]'
                     }`}
                   >
                     <Icon size={19} />
@@ -139,7 +139,7 @@ export function ProcessPillars({ onOpenQuote }) {
             </div>
 
             <div className="lg:col-span-7">
-              <div className="bg-[#F6F7F9] border border-neutral-200 overflow-hidden">
+              <div className="bg-[#E4E5E7] border border-neutral-300/80 overflow-hidden">
                 <div className="grid grid-cols-1 md:grid-cols-12">
                   <div className="md:col-span-6 p-7 sm:p-9 flex flex-col justify-between min-h-[280px]">
                     <div>
@@ -150,7 +150,7 @@ export function ProcessPillars({ onOpenQuote }) {
                       <h3 className="mt-4 font-display font-semibold text-2xl text-[#0E1116] leading-snug">
                         {current.title}
                       </h3>
-                      <p className="mt-3 text-[14.5px] leading-[1.68] text-[#4B5563]">
+                      <p className="mt-3 text-[14.5px] leading-[1.68] text-[#525D6C]">
                         {current.detail}
                       </p>
                     </div>

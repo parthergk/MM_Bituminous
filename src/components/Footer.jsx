@@ -9,7 +9,7 @@ export function Footer({ onOpenQuote }) {
   return (
     <footer id="contact" className="bg-[#0E1116] text-white">
       {/* Crisp Pre-Footer Conversion Band */}
-      <div className="bg-[#F6F7F9] text-[#11151C] border-t border-neutral-200">
+      <div className="bg-[#E4E5E7] text-[#0E1116] border-t border-neutral-300/80">
         <div className="max-w-[1380px] mx-auto px-5 sm:px-8 py-14 sm:py-18 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
           <div className="max-w-xl">
             <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#C41E22] font-semibold">
@@ -51,7 +51,7 @@ export function Footer({ onOpenQuote }) {
           className="absolute inset-0 opacity-85"
           style={{
             backgroundImage:
-              'repeating-linear-gradient(90deg, #F2B705 0px, #F2B705 28px, transparent 28px, transparent 52px)',
+              'repeating-linear-gradient(90deg, #C41E22 0px, #C41E22 28px, transparent 28px, transparent 52px)',
           }}
         />
       </div>
@@ -62,7 +62,7 @@ export function Footer({ onOpenQuote }) {
           {/* Plant Details */}
           <div className="lg:col-span-5 space-y-5">
             <div>
-              <div className="font-mono-tech text-[10.5px] uppercase tracking-[0.18em] text-[#F2B705]">
+              <div className="font-mono-tech text-[10.5px] uppercase tracking-[0.18em] text-[#C41E22]">
                 Manufacturing Facility
               </div>
               <p className="mt-2.5 text-[15px] text-white font-medium">{COMPANY.name}</p>
@@ -131,7 +131,7 @@ export function Footer({ onOpenQuote }) {
                 <li key={p.id}>
                   <Link
                     href={`/products/${p.id}`}
-                    className="hover:text-[#F2B705] transition-colors"
+                    className="hover:text-[#C41E22] transition-colors"
                   >
                     {p.name} ({p.standard})
                   </Link>

@@ -6,14 +6,12 @@
   --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
 
   --color-asphalt: #0e1116;
-  --color-asphalt-light: #161b22;
   --color-mm-crimson: #c41e22;
   --color-mm-crimson-hover: #a5161a;
-  --color-mm-amber: #f2b705;
-  --color-concrete: #f3f4f6;
-  --color-concrete-deep: #e8eaed;
-  --color-ink: #11151c;
+  --color-studio: #efefef;
+  --color-studio-deep: #e4e5e7;
   --color-ink-muted: #525d6c;
+  --color-ink-light: #d4d8df;
 }
 
 :root {
