@@ -2,8 +2,8 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, Download } from 'lucide-react';
-import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
+import { ArrowRight } from 'lucide-react';
+import { EMULSION_PRODUCTS } from '../data/products';
 
 const GRADE_MEDIA = {
   pmb: { src: '/images/highway-paving.jpg', position: 'object-center' },
@@ -102,7 +102,7 @@ export function ProductSpecs() {
       className="relative bg-[#0E1116] text-white border-b border-white/10 lg:h-[340vh]"
     >
       {/* Sticky full-viewport frame on desktop; normal flow on mobile/tablet */}
-      <div className="relative lg:sticky lg:top-0 lg:h-screen lg:flex lg:flex-col lg:justify-center overflow-hidden py-20 lg:py-0 lg:pt-16">
+      <div className="relative lg:sticky lg:top-0 lg:h-screen lg:flex lg:flex-col lg:justify-center overflow-hidden pt-20 pb-24 sm:pb-28 lg:pt-20 lg:pb-16">
         {/* Subtle asphalt grain matching Hero */}
         <div className="absolute inset-0 asphalt-grain opacity-60 pointer-events-none" />
 
@@ -172,19 +172,10 @@ export function ProductSpecs() {
                 </div>
               </div>
 
-              <div className="mt-4 flex items-center justify-between gap-4 text-[12px] text-white/50">
+              <div className="mt-4 text-[12px] text-white/50">
                 <span className="font-mono-tech text-[10.5px] uppercase tracking-[0.14em]">
                   Bulk Tankers · 200L Steel Drums
                 </span>
-                <a
-                  href={COMPANY.brochurePath}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 font-medium text-white/75 hover:text-[#F2B705] transition-colors shrink-0"
-                >
-                  <Download size={13} />
-                  <span>Brochure PDF</span>
-                </a>
               </div>
             </div>
 
