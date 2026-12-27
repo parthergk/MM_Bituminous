@@ -1,14 +1,28 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Maximize2, X } from 'lucide-react';
 import { LAB_INSTRUMENTS } from '../data/products';
 
 export function QcLabKuka() {
   const [selectedImage, setSelectedImage] = useState(null);
 
+  useEffect(() => {
+    if (!selectedImage) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') setSelectedImage(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [selectedImage]);
+
   return (
-    <section id="lab" className="bg-[#EFEFEF] text-[#0E1116] py-20 sm:py-26 border-b border-neutral-300/70">
+    <section id="lab" className="scroll-mt-20 bg-[#EFEFEF] text-[#0E1116] py-20 sm:py-26 border-b border-neutral-300/70">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
         {/* KUKA-inspired minimalist precision engineering hero card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pb-12 border-b border-neutral-300/60">
@@ -18,7 +32,7 @@ export function QcLabKuka() {
                 <div className="font-mono-tech text-[10.5px] uppercase tracking-[0.2em] text-[#C41E22] font-semibold">
                   In-House QC Laboratory
                 </div>
-                <h2 className="mt-3 font-display font-semibold text-[clamp(2rem,3.6vw,3.1rem)] leading-[1.06] tracking-[-0.03em] text-[#0E1116]">
+                <h2 className="mt-3 font-display font-medium text-[clamp(2rem,3.6vw,3.1rem)] leading-[1.06] tracking-[-0.03em] text-[#0E1116]">
                   Every batch.
                   <br />
                   Verified.
@@ -47,8 +61,8 @@ export function QcLabKuka() {
             </div>
           </div>
 
-          <div className="lg:col-span-7">
-            <div className="relative bg-[#EAEAEA] overflow-hidden">
+          <div className="lg:col-span-7 flex items-start gap-6 lg:gap-8">
+            <div className="relative bg-[#EAEAEA] overflow-hidden w-full">
               <img
                 src="/images/lab-precision.jpg"
                 alt="Precision brushed steel digital rotary viscometer testing glossy black bitumen emulsion in a studio lab setup"
@@ -57,6 +71,22 @@ export function QcLabKuka() {
               <div className="absolute top-4 right-4 bg-[#EFEFEF]/90 backdrop-blur-xs px-3 py-1.5 font-mono-tech text-[10px] uppercase tracking-[0.16em] text-[#0E1116] border border-neutral-300/80">
                 Calibrated Daily · Zero Variance
               </div>
+            </div>
+
+            {/* Matching vertical section rail (mirrors × ABOUT & × PRODUCTS) */}
+            <div
+              aria-hidden="true"
+              className="hidden sm:flex flex-col items-center gap-4 shrink-0 pt-1 select-none"
+            >
+              <span className="w-px h-10 bg-neutral-400/70" />
+              <span
+                className="font-mono-tech text-[10px] font-semibold uppercase tracking-[0.26em] text-[#0E1116]/70"
+                style={{ writingMode: 'vertical-rl' }}
+              >
+                <span className="text-[#C41E22] mb-2 inline-block">×</span>
+                LAB
+              </span>
+              <span className="w-px h-10 bg-neutral-400/70" />
             </div>
           </div>
         </div>

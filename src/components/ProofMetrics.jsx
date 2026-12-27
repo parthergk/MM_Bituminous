@@ -4,7 +4,7 @@ import { ScrollRevealHeading } from './ScrollRevealHeading';
 
 export function ProofMetrics() {
   return (
-    <section id="about" className="bg-[#EFEFEF] text-[#0E1116] border-b border-neutral-300/70">
+    <section id="about" className="scroll-mt-20 bg-[#EFEFEF] text-[#0E1116] border-b border-neutral-300/70">
       {/* Roofora-inspired oversized KPI proof strip */}
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.05fr_1.05fr_1.4fr_0.75fr] divide-y sm:divide-y-0 lg:divide-x divide-neutral-300/80 border-b border-neutral-300/80">

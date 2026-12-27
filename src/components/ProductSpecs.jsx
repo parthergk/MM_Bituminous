@@ -116,7 +116,7 @@ export function ProductSpecs() {
                   Emulsion Portfolio
                 </span>
               </div>
-              <h2 className="font-display font-semibold text-white text-[clamp(1.85rem,3vw,2.65rem)] leading-[1.08] tracking-[-0.025em] max-w-[660px]">
+              <h2 className="font-display font-medium text-white text-[clamp(1.85rem,3vw,2.65rem)] leading-[1.08] tracking-[-0.025em] max-w-[660px]">
                 The right emulsion for every pavement layer.
               </h2>
             </div>
@@ -149,7 +149,7 @@ export function ProductSpecs() {
                   );
                 })}
 
-                <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0E1116]/90 via-[#0E1116]/45 to-transparent pointer-events-none" />
+                <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#0E1116]/95 via-[#0E1116]/65 to-transparent pointer-events-none" />
 
                 {/* Minimal spec strip anchored along bottom edge */}
                 <div className="absolute inset-x-0 bottom-0 z-10 px-5 py-4 flex items-end justify-between gap-4">

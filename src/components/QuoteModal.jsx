@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { CheckCircle2, Mail, Phone, X } from 'lucide-react';
+import { CheckCircle2, Mail, MessageCircle, Phone, X } from 'lucide-react';
 import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
 
 export function QuoteModal({ open, initialGrade = '', onClose }) {
@@ -18,23 +18,33 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
-    if (open) {
-      setSubmitted(false);
-      setForm((prev) => ({
-        ...prev,
-        grade: initialGrade || prev.grade || EMULSION_PRODUCTS[0].name,
-      }));
-    }
-  }, [open, initialGrade]);
+    if (!open) return;
+    setSubmitted(false);
+    setForm((prev) => ({
+      ...prev,
+      grade: initialGrade || prev.grade || EMULSION_PRODUCTS[0].name,
+    }));
+
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [open, initialGrade, onClose]);
 
   if (!open) return null;
 
+  const rfqText = `Hello MM Bituminous Products,\n\nI would like a quotation for:\n- Grade: ${form.grade}\n- Packaging: ${form.packaging}\n- Estimated Quantity: ${form.quantity}\n- Delivery Location: ${form.location || 'TBD'}\n- Contact Name: ${form.name}\n- Organization: ${form.company}\n- Phone: ${form.phone}\n- Notes: ${form.notes || 'None'}\n\nThank you.`;
   const mailSubject = encodeURIComponent(
     `RFQ: ${form.grade} — ${form.quantity} (${form.company || form.name || 'Inquiry'})`
   );
-  const mailBody = encodeURIComponent(
-    `Hello MM Bituminous Products,\n\nI would like a quotation for:\n- Grade: ${form.grade}\n- Packaging: ${form.packaging}\n- Estimated Quantity: ${form.quantity}\n- Delivery Location: ${form.location || 'TBD'}\n- Contact Name: ${form.name}\n- Organization: ${form.company}\n- Phone: ${form.phone}\n- Notes: ${form.notes || 'None'}\n\nThank you.`
-  );
+  const mailBody = encodeURIComponent(rfqText);
+  const whatsappUrl = `https://wa.me/91${COMPANY.rawPhones[0]}?text=${encodeURIComponent(rfqText)}`;
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -86,17 +96,26 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
               desk below.
             </p>
 
-            <div className="mt-6 flex flex-col sm:flex-row justify-center gap-3">
+            <div className="mt-6 flex flex-col sm:flex-row flex-wrap justify-center gap-3">
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#C41E22] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#A5161A] transition-colors"
+              >
+                <MessageCircle size={15} />
+                <span>Send on WhatsApp</span>
+              </a>
               <a
                 href={`mailto:${COMPANY.email}?subject=${mailSubject}&body=${mailBody}`}
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#C41E22] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#A5161A] transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#0E1116] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#C41E22] transition-colors"
               >
                 <Mail size={15} />
                 <span>Send via Email</span>
               </a>
               <a
                 href={`tel:${COMPANY.rawPhones[0]}`}
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#0E1116] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#C41E22] transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 border border-neutral-300 text-[#0E1116] text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:border-[#0E1116] transition-colors"
               >
                 <Phone size={15} />
                 <span>Call {COMPANY.phones[0]}</span>

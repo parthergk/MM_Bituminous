@@ -7,7 +7,7 @@ import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
 
 export function Footer({ onOpenQuote }) {
   return (
-    <footer id="contact" className="bg-[#0E1116] text-white">
+    <footer id="contact" className="scroll-mt-20 bg-[#0E1116] text-white">
       {/* Subtle dashed red highway line strip along the top edge of the footer */}
       <div className="h-[3px] w-full bg-[#0E1116] relative overflow-hidden">
         <div
@@ -24,7 +24,7 @@ export function Footer({ onOpenQuote }) {
         {/* Footer CTA — title + compact buttons on left, aligned subtitle on right */}
         <div className="mb-14 flex flex-col lg:flex-row lg:items-start justify-between gap-8 lg:gap-12">
           <div className="max-w-xl">
-            <h2 className="font-display font-semibold text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.12] tracking-[-0.025em] text-white">
+            <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.12] tracking-[-0.025em] text-white">
               Need bitumen emulsion supply for your next highway tender?
             </h2>
 
@@ -162,9 +162,9 @@ export function Footer({ onOpenQuote }) {
           <img
             src="/images/MM roadmark.png"
             alt="MM Bituminous Products"
-            className="h-[9.5vw] w-auto object-contain shrink-0"
+            className="h-[8.8vw] sm:h-[9.5vw] w-auto object-contain shrink-0"
           />
-          <span className="font-display font-bold uppercase tracking-[-0.03em] leading-[0.86] text-[#EFEFEF] text-[12.2vw] whitespace-nowrap">
+          <span className="font-display font-bold uppercase tracking-[-0.03em] leading-[0.86] text-[#EFEFEF] text-[11.2vw] sm:text-[12.2vw] whitespace-nowrap">
             BITUMINOUS
           </span>
         </div>

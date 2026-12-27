@@ -23,6 +23,29 @@ export const metadata = {
   title: 'MM Bituminous Products — Precision Highway Bitumen Emulsions',
   description:
     'ISO 9001 certified & BIS approved (IS 8887) manufacturer of PMB, RS-1, SS-1, MS, and Cold Mix Bitumen Emulsions. 100+ MT/day automated plant in Karnal, Haryana.',
+  openGraph: {
+    title: 'MM Bituminous Products — Highway Bitumen Emulsions',
+    description:
+      'ISO 9001 certified & BIS approved (IS 8887) manufacturer of PMB, RS-1, SS-1, MS, and Cold Mix emulsions. 100+ MT/day automated plant in Karnal, Haryana.',
+    type: 'website',
+    locale: 'en_IN',
+    siteName: 'MM Bituminous Products',
+    images: [
+      {
+        url: '/images/hero-tanker.png',
+        width: 1200,
+        height: 630,
+        alt: 'MM Bituminous Products bulk bitumen emulsion tanker',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'MM Bituminous Products — Highway Bitumen Emulsions',
+    description:
+      'ISO 9001 certified & BIS approved (IS 8887) bitumen emulsion manufacturer in Karnal, Haryana.',
+    images: ['/images/hero-tanker.png'],
+  },
 };
 
 export default function RootLayout({ children }) {

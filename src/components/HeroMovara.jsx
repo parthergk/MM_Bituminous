@@ -119,7 +119,7 @@ export function HeroMovara({ onOpenQuote }) {
 
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 lg:gap-12">
             <div className="animate-fade-up">
-              <h1 className="font-display font-semibold text-white text-[clamp(2.25rem,4.15vw,3.875rem)] leading-[1.04] tracking-[-0.03em]">
+              <h1 className="font-display font-medium text-white text-[clamp(2.25rem,4.15vw,3.875rem)] leading-[1.04] tracking-[-0.03em]">
                 <span className="block sm:whitespace-nowrap">Bitumen emulsions built</span>
                 <span className="block sm:whitespace-nowrap">to keep highways moving.</span>
               </h1>
