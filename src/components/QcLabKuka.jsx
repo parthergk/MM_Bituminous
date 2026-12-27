@@ -89,25 +89,19 @@ export function QcLabKuka() {
                     subtitle: inst.description,
                   })
                 }
-                className="group text-left bg-white p-4 border border-neutral-200/90 hover:border-[#0B3C78] transition-all flex flex-col justify-between cursor-pointer tech-brackets text-neutral-300 hover:text-[#C41E22]"
+                className="group text-left bg-white p-3.5 border border-neutral-200/90 hover:border-[#0B3C78] transition-all flex flex-col cursor-pointer tech-brackets text-neutral-300 hover:text-[#C41E22]"
               >
                 <div className="tech-brackets-inner flex flex-col h-full text-[#11151C]">
-                  <div className="flex items-center justify-between mb-3">
-                    <span className="font-mono-tech text-[10px] font-semibold tracking-[0.14em] text-[#0B3C78]">
-                      {inst.code}
-                    </span>
-                    <span className="font-mono-tech text-[9.5px] uppercase tracking-[0.12em] text-[#525D6C] bg-[#F3F4F6] px-2 py-0.5">
-                      {inst.tag}
-                    </span>
-                  </div>
-
-                  <div className="relative overflow-hidden bg-[#14171C] aspect-[4/3] mb-4">
+                  <div className="relative overflow-hidden bg-[#14171C] aspect-[4/3]">
                     <img
                       src={inst.image}
                       alt={`${inst.name} ${inst.subtitle} inside MM Bituminous testing lab`}
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     />
-                    <div className="absolute inset-0 bg-[#0E1116]/0 group-hover:bg-[#0E1116]/20 transition-colors flex items-center justify-center">
+                    <span className="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#0E1116]/80 backdrop-blur-xs font-mono-tech text-[9.5px] font-semibold tracking-[0.14em] text-white">
+                      {inst.code}
+                    </span>
+                    <div className="absolute inset-0 bg-[#0E1116]/0 group-hover:bg-[#0E1116]/25 transition-colors flex items-center justify-center">
                       <Maximize2
                         size={18}
                         className="text-white opacity-0 group-hover:opacity-100 transition-opacity"
@@ -115,15 +109,12 @@ export function QcLabKuka() {
                     </div>
                   </div>
 
-                  <div className="mt-auto">
-                    <h4 className="font-display font-semibold text-[15.5px] text-[#0E1116] leading-snug">
+                  <div className="pt-3.5 pb-1">
+                    <h4 className="font-display font-semibold text-[15px] text-[#0E1116] leading-snug">
                       {inst.name}
                     </h4>
-                    <p className="mt-0.5 text-[12px] font-medium text-[#C41E22]">
+                    <p className="mt-1 font-mono-tech text-[10.5px] uppercase tracking-[0.12em] text-[#C41E22]">
                       {inst.parameter}
-                    </p>
-                    <p className="mt-2 text-[12.5px] leading-relaxed text-[#525D6C]">
-                      {inst.description}
                     </p>
                   </div>
                 </div>
