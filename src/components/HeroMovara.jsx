@@ -1,21 +1,77 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { COMPANY } from '../data/products';
 
 export function HeroMovara({ onOpenQuote }) {
+  const sectionRef = useRef(null);
+  const bgRef = useRef(null);
+  const watermarkRef = useRef(null);
+
+  useEffect(() => {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reducedMotion) return;
+
+    let rafId = null;
+
+    const updateParallax = () => {
+      const section = sectionRef.current;
+      if (!section) return;
+
+      const scrollY = window.scrollY;
+      const height = section.offsetHeight || window.innerHeight;
+
+      if (scrollY <= height + 120) {
+        const clamped = Math.max(0, Math.min(scrollY, height));
+        const progress = clamped / height;
+
+        // Background tanker lags behind content at ~0.38x speed with a slight zoom
+        if (bgRef.current) {
+          const bgOffset = clamped * 0.38;
+          const bgScale = 1.06 + progress * 0.04;
+          bgRef.current.style.transform = `translate3d(0, ${bgOffset}px, 0) scale(${bgScale})`;
+        }
+
+        // Architectural watermark sits on an intermediate depth plane (~0.2x)
+        if (watermarkRef.current) {
+          const wmOffset = clamped * 0.2;
+          watermarkRef.current.style.transform = `translate3d(0, ${wmOffset}px, 0)`;
+        }
+      }
+      rafId = null;
+    };
+
+    const onScroll = () => {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(updateParallax);
+      }
+    };
+
+    updateParallax();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+    };
+  }, []);
+
   return (
     <section
+      ref={sectionRef}
       id="top"
       className="relative min-h-screen w-full bg-[#0E1116] text-white overflow-hidden flex flex-col justify-between pt-20 pb-7 sm:pb-9"
     >
-      {/* Background moody tanker photography */}
-      <div className="absolute inset-0">
+      {/* Background moody tanker photography (parallax layer) */}
+      <div className="absolute inset-0 overflow-hidden">
         <img
+          ref={bgRef}
           src="/images/hero-tanker.png"
           alt="Crimson-red bulk bitumen emulsion tanker inside dark architectural concrete bay"
-          className="w-full h-full object-cover object-center scale-[1.01]"
+          className="absolute inset-x-0 -top-[6%] w-full h-[112%] object-cover object-center will-change-transform scale-[1.06]"
         />
         {/* Top dark bar scrim */}
         <div className="absolute inset-x-0 top-0 h-36 bg-gradient-to-b from-[#0E1116]/90 via-[#0E1116]/45 to-transparent" />
@@ -27,10 +83,11 @@ export function HeroMovara({ onOpenQuote }) {
         <div className="absolute inset-0 asphalt-grain opacity-70 pointer-events-none" />
       </div>
 
-      {/* Giant subtle architectural watermark flanking the upper concrete wall */}
+      {/* Giant subtle architectural watermark flanking the upper concrete wall (mid parallax plane) */}
       <div
+        ref={watermarkRef}
         aria-hidden="true"
-        className="pointer-events-none select-none absolute inset-x-0 top-[15%] sm:top-[17%] flex justify-center overflow-hidden px-4"
+        className="pointer-events-none select-none absolute inset-x-0 top-[15%] sm:top-[17%] flex justify-center overflow-hidden px-4 will-change-transform"
       >
         <span className="font-display font-bold uppercase tracking-[0.16em] text-white/[0.065] text-[clamp(3.2rem,10.5vw,9.2rem)] leading-none whitespace-nowrap">
           MM EMULSION
