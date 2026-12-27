@@ -1,12 +1,12 @@
 'use client';
 
 import React, { useState } from 'react';
-import { ArrowRight, Cpu, Leaf, Shield, Target } from 'lucide-react';
+import { Cpu, Leaf, Shield, Target } from 'lucide-react';
 import { EXECUTION_PILLARS, SUPPLY_STEPS } from '../data/products';
 
 const PILLAR_ICONS = [Target, Shield, Cpu, Leaf];
 
-export function ProcessPillars({ onOpenQuote }) {
+export function ProcessPillars() {
   const [activeStep, setActiveStep] = useState(0);
 
   return (
@@ -81,30 +81,16 @@ export function ProcessPillars({ onOpenQuote }) {
 
         {/* Option A: Horizontal 4-Stage Engineering Pipeline */}
         <div className="mt-22 pt-16 border-t border-neutral-300/70">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
-            <div>
-              <div className="flex items-center gap-2.5 mb-3">
-                <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
-                <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.2em] text-[#525D6C] font-medium">
-                  Supply Workflow
-                </span>
-              </div>
-              <h2 className="font-display font-semibold text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.1] tracking-[-0.025em] text-[#0E1116]">
-                From tender spec to site dispatch.
-              </h2>
+          <div className="mb-14">
+            <div className="flex items-center gap-2.5 mb-3">
+              <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
+              <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.2em] text-[#525D6C] font-medium">
+                Supply Workflow
+              </span>
             </div>
-
-            <button
-              type="button"
-              onClick={() => onOpenQuote()}
-              className="group inline-flex items-center gap-2.5 pb-1.5 border-b border-[#0E1116]/30 hover:border-[#C41E22] text-[13px] font-semibold text-[#0E1116] hover:text-[#C41E22] transition-colors cursor-pointer shrink-0 self-start md:self-auto"
-            >
-              <span>Schedule Dispatch Inquiry</span>
-              <ArrowRight
-                size={15}
-                className="text-[#C41E22] group-hover:translate-x-1 transition-transform"
-              />
-            </button>
+            <h2 className="font-display font-semibold text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.1] tracking-[-0.025em] text-[#0E1116]">
+              From tender spec to site dispatch.
+            </h2>
           </div>
 
           <div className="relative">

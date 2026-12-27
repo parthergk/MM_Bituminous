@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Download, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
 import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
 
 export function Footer({ onOpenQuote }) {
@@ -140,24 +140,17 @@ export function Footer({ onOpenQuote }) {
             </ul>
           </div>
 
-          {/* Downloads / Certs */}
+          {/* Certifications */}
           <div className="lg:col-span-2">
             <div className="font-mono-tech text-[10.5px] uppercase tracking-[0.18em] text-white/45 mb-4">
-              Documents
+              Certifications
             </div>
-            <a
-              href={COMPANY.brochurePath}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2.5 border border-white/20 text-[12.5px] font-medium text-white hover:border-[#C41E22] hover:bg-[#C41E22] transition-colors"
-            >
-              <Download size={14} />
-              <span>Brochure PDF</span>
-            </a>
-            <div className="mt-4 font-mono-tech text-[10px] uppercase tracking-[0.14em] text-white/45 leading-relaxed">
+            <div className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-white/75 leading-relaxed">
               ISO 9001 Certified
               <br />
               BIS Approved · IS 8887
+              <br />
+              <span className="text-white/45">100+ MT / Day Plant</span>
             </div>
           </div>
         </div>

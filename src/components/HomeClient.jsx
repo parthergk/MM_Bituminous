@@ -28,7 +28,7 @@ export function HomeClient() {
         <ProofMetrics />
         <ProductSpecs onOpenQuote={handleOpenQuote} />
         <QcLabKuka />
-        <ProcessPillars onOpenQuote={handleOpenQuote} />
+        <ProcessPillars />
       </main>
 
       <Footer onOpenQuote={handleOpenQuote} />

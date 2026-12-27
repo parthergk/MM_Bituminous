@@ -2,8 +2,8 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Check, FileText, PackageCheck } from 'lucide-react';
-import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
+import { ArrowLeft, ArrowRight, Check, PackageCheck } from 'lucide-react';
+import { EMULSION_PRODUCTS } from '../data/products';
 import { Navbar } from './Navbar';
 import { Footer } from './Footer';
 import { QuoteModal } from './QuoteModal';
@@ -56,15 +56,6 @@ export function ProductDetailClient({ product }) {
                 <span>Request Quote</span>
                 <ArrowRight size={15} />
               </button>
-              <a
-                href={COMPANY.brochurePath}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 border border-white/25 text-white text-[12.5px] font-semibold hover:border-white transition-colors"
-              >
-                <FileText size={15} />
-                <span>Brochure PDF</span>
-              </a>
             </div>
           </div>
         </div>

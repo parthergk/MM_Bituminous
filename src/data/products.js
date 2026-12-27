@@ -10,7 +10,6 @@ export const COMPANY = {
   phones: ['+91 98179 76877', '+91 98178 76877'],
   rawPhones: ['9817976877', '9817876877'],
   email: 'mmbitumen@gmail.com',
-  brochurePath: '/MM_Bituminous_Products_Brochure.pdf',
 };
 
 export const PROOF_METRICS = [
