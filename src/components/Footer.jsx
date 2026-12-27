@@ -156,10 +156,17 @@ export function Footer({ onOpenQuote }) {
         </div>
       </div>
 
-      {/* Full-width edge-to-edge footer wordmark (no //, centered across entire viewport) */}
-      <div className="w-full pt-8 pb-4 px-3 sm:px-5 overflow-hidden select-none">
-        <div className="font-display font-bold uppercase tracking-[-0.03em] leading-[0.86] text-white text-[10.8vw] text-center whitespace-nowrap">
-          MM BITUMINOUS
+      {/* Full-width edge-to-edge footer wordmark with MM roadmark logo + BITUMINOUS */}
+      <div className="w-full pt-8 pb-4 px-3 sm:px-5 overflow-hidden select-none flex items-center justify-center">
+        <div className="inline-flex items-center justify-center gap-[2vw]">
+          <img
+            src="/images/MM roadmark.png"
+            alt="MM Bituminous Products"
+            className="h-[8.6vw] w-auto object-contain shrink-0"
+          />
+          <span className="font-display font-bold uppercase tracking-[-0.03em] leading-[0.86] text-[#EFEFEF] text-[10.8vw] whitespace-nowrap">
+            BITUMINOUS
+          </span>
         </div>
       </div>
 
