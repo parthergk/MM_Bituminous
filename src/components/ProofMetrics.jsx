@@ -50,7 +50,7 @@ export function ProofMetrics() {
           {/* Right editorial column with hairline divider & vertical rail */}
           <div className="lg:col-span-7 lg:pl-14 lg:border-l border-neutral-200 flex items-center justify-between gap-8 lg:gap-12">
             <div className="max-w-[600px]">
-              <h2 className="font-display text-[clamp(1.65rem,2.75vw,2.5rem)] leading-[1.22] tracking-[-0.02em] font-medium text-[#525D6C]">
+              <h2 className="font-display text-[clamp(1.4rem,2.15vw,1.95rem)] leading-[1.28] tracking-[-0.02em] font-medium text-[#525D6C]">
                 Built for highway infrastructure that cannot afford batch variance.{' '}
                 <span className="text-[#0E1116] font-semibold">
                   Every metric ton of {COMPANY.trademark}
@@ -59,11 +59,10 @@ export function ProofMetrics() {
                 adhesion, and dependable field performance.
               </h2>
 
-              <p className="mt-7 text-[14.5px] sm:text-[15.5px] leading-[1.72] text-[#7A8494] max-w-[520px]">
-                Formulated under strict ISO 9001 and BIS IS 8887 norms, our computerized plant on
-                G.T. Road delivers consistent 100+ MT/day output. From national highway paving to
-                PWD and PMGSY works, every load is lab-verified for reliable bonding on day one
-                and durability years later.
+              <p className="mt-6 text-[14.5px] sm:text-[15px] leading-[1.7] text-[#7A8494] max-w-[540px]">
+                Formulated under ISO 9001 and BIS IS 8887 norms, our Karnal plant delivers
+                100+ MT/day of lab-verified emulsion for national highways, PWD, and PMGSY
+                works built to last.
               </p>
             </div>
 
