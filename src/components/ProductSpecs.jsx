@@ -102,7 +102,7 @@ export function ProductSpecs() {
       className="relative bg-[#0E1116] text-white border-b border-white/10 lg:h-[340vh]"
     >
       {/* Sticky full-viewport frame on desktop; normal flow on mobile/tablet */}
-      <div className="relative lg:sticky lg:top-0 lg:h-screen lg:flex lg:flex-col lg:justify-center overflow-hidden pt-20 pb-24 sm:pb-28 lg:pt-20 lg:pb-16">
+      <div className="relative lg:sticky lg:top-0 lg:h-screen lg:flex lg:flex-col lg:justify-center overflow-hidden py-20">
         {/* Subtle asphalt grain matching Hero */}
         <div className="absolute inset-0 asphalt-grain opacity-60 pointer-events-none" />
 
