@@ -7,19 +7,23 @@ export function ProofMetrics() {
     <section id="about" className="bg-white text-[#11151C] border-b border-neutral-200">
       {/* Roofora-inspired oversized KPI proof strip */}
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
-        <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-neutral-200 border-b border-neutral-200">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.05fr_1.05fr_1.4fr_0.75fr] divide-y sm:divide-y-0 lg:divide-x divide-neutral-200 border-b border-neutral-200">
           {PROOF_METRICS.map((metric, idx) => (
             <div
               key={metric.label}
-              className={`py-9 sm:py-12 ${
-                idx % 2 === 1 ? 'pl-6 sm:pl-10 lg:pl-10' : 'pr-6 sm:pr-10'
-              } ${idx >= 2 ? 'lg:pl-10' : 'lg:pr-10'}`}
+              className={`py-8 sm:py-11 ${
+                idx === 0
+                  ? 'lg:pr-8'
+                  : idx === PROOF_METRICS.length - 1
+                  ? 'lg:pl-8'
+                  : 'lg:px-8'
+              } ${idx % 2 === 1 ? 'sm:pl-8 lg:pl-8' : 'sm:pr-8'}`}
             >
-              <div className="flex items-baseline gap-2">
-                <span className="font-display font-semibold tracking-[-0.03em] text-[#0E1116] text-[clamp(2rem,3.6vw,3.35rem)] leading-none">
+              <div className="flex items-baseline gap-2 flex-nowrap">
+                <span className="font-display font-semibold tracking-[-0.03em] text-[#0E1116] text-[clamp(1.85rem,2.85vw,2.95rem)] leading-none whitespace-nowrap">
                   {metric.value}
                 </span>
-                <span className="font-mono-tech text-[10.5px] font-semibold tracking-[0.14em] text-[#C41E22] uppercase">
+                <span className="font-mono-tech text-[10.5px] font-semibold tracking-[0.14em] text-[#C41E22] uppercase whitespace-nowrap">
                   {metric.unit}
                 </span>
               </div>
