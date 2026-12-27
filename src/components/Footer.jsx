@@ -154,14 +154,16 @@ export function Footer({ onOpenQuote }) {
             </div>
           </div>
         </div>
+      </div>
 
-        {/* Monumental Roofora/Movara-inspired footer wordmark */}
-        <div className="pt-8 pb-4 overflow-hidden select-none">
-          <div className="font-display font-bold uppercase tracking-[-0.03em] leading-[0.88] text-white text-[clamp(2.4rem,9.2vw,8.4rem)] whitespace-nowrap">
-            <span className="text-[#C41E22] mr-3 sm:mr-5">//</span>MM BITUMINOUS
-          </div>
+      {/* Full-width edge-to-edge footer wordmark (no //, centered across entire viewport) */}
+      <div className="w-full pt-8 pb-4 px-3 sm:px-5 overflow-hidden select-none">
+        <div className="font-display font-bold uppercase tracking-[-0.03em] leading-[0.86] text-white text-[10.8vw] text-center whitespace-nowrap">
+          MM BITUMINOUS
         </div>
+      </div>
 
+      <div className="max-w-[1380px] mx-auto px-5 sm:px-8 pb-10">
         <div className="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[12px] text-white/45">
           <span>
             © {new Date().getFullYear()} {COMPANY.name}. All rights reserved.
