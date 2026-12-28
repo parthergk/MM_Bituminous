@@ -1,11 +1,11 @@
-import { IBM_Plex_Mono, Inter, Space_Grotesk } from 'next/font/google';
+import { IBM_Plex_Mono, Inter, Manrope } from 'next/font/google';
 import { SmoothScroll } from '@/components/SmoothScroll';
 import './globals.css';
 
-const spaceGrotesk = Space_Grotesk({
+const manrope = Manrope({
   subsets: ['latin'],
-  weight: ['500', '600', '700'],
-  variable: '--font-space-grotesk',
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-manrope',
 });
 
 const inter = Inter({
@@ -53,7 +53,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${inter.variable} ${ibmPlexMono.variable}`}
+      className={`${manrope.variable} ${inter.variable} ${ibmPlexMono.variable}`}
     >
       <body className="bg-[#0E1116] text-[#0E1116] antialiased selection:bg-[#C41E22] selection:text-[#EFEFEF]">
         <SmoothScroll />
