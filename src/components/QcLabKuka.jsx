@@ -22,7 +22,7 @@ export function QcLabKuka() {
   }, [selectedImage]);
 
   return (
-    <section id="lab" className="scroll-mt-20 bg-[#EFEFEF] text-[#0E1116] pb-20 sm:pb-26 pt-40 sm:pt-48 border-b border-neutral-300/70">
+    <section id="lab" className="scroll-mt-20 bg-[#EFEFEF] text-[#0E1116] pt-20 sm:pt-32 lg:pt-44 pb-16 sm:pb-20 lg:pb-26 border-b border-neutral-300/70">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
         {/* KUKA-inspired minimalist precision engineering hero card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pb-12 border-b border-neutral-300/60">
@@ -68,7 +68,7 @@ export function QcLabKuka() {
                 alt="Precision brushed steel digital rotary viscometer testing glossy black bitumen emulsion in a studio lab setup"
                 className="w-full aspect-[16/9] object-cover object-center"
               />
-              <div className="absolute top-4 right-4 bg-[#EFEFEF]/90 backdrop-blur-xs px-3 py-1.5 font-mono-tech text-[10px] uppercase tracking-[0.16em] text-[#0E1116] border border-neutral-300/80">
+              <div className="absolute top-3 right-3 sm:top-4 sm:right-4 bg-[#EFEFEF]/90 backdrop-blur-xs px-2.5 py-1 sm:px-3 sm:py-1.5 font-mono-tech text-[9px] sm:text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#0E1116] border border-neutral-300/80">
                 Calibrated Daily · Zero Variance
               </div>
             </div>

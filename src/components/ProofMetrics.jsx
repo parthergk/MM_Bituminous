@@ -11,23 +11,29 @@ export function ProofMetrics() {
           {PROOF_METRICS.map((metric, idx) => (
             <div
               key={metric.label}
-              className={`py-8 sm:py-11 ${
+              className={`py-7 sm:py-10 lg:py-11 ${
+                idx < 2 ? 'sm:border-b lg:border-b-0 border-neutral-300/80' : ''
+              } ${
+                idx % 2 === 1
+                  ? 'sm:pl-8 sm:border-l lg:border-l-0 border-neutral-300/80'
+                  : 'sm:pr-8'
+              } ${
                 idx === 0
-                  ? 'lg:pr-8'
+                  ? 'lg:pl-0 lg:pr-8'
                   : idx === PROOF_METRICS.length - 1
-                  ? 'lg:pl-8'
+                  ? 'lg:pl-8 lg:pr-0'
                   : 'lg:px-8'
-              } ${idx % 2 === 1 ? 'sm:pl-8 lg:pl-8' : 'sm:pr-8'}`}
+              }`}
             >
-              <div className="flex items-baseline gap-2 flex-nowrap">
-                <span className="font-display font-semibold tracking-[-0.03em] text-[#0E1116] text-[clamp(1.85rem,2.85vw,2.95rem)] leading-none whitespace-nowrap">
+              <div className="flex items-baseline gap-1.5 sm:gap-2 flex-nowrap">
+                <span className="font-display font-semibold tracking-[-0.03em] text-[#0E1116] text-[clamp(1.6rem,2.85vw,2.95rem)] leading-none whitespace-nowrap">
                   {metric.value}
                 </span>
-                <span className="font-mono-tech text-[10.5px] font-semibold tracking-[0.14em] text-[#C41E22] uppercase whitespace-nowrap">
+                <span className="font-mono-tech text-[9.5px] sm:text-[10.5px] font-semibold tracking-[0.12em] sm:tracking-[0.14em] text-[#C41E22] uppercase whitespace-nowrap">
                   {metric.unit}
                 </span>
               </div>
-              <p className="mt-3 text-[13.5px] font-semibold text-[#0E1116]">{metric.label}</p>
+              <p className="mt-2.5 sm:mt-3 text-[13.5px] font-semibold text-[#0E1116]">{metric.label}</p>
               <p className="mt-0.5 text-[12.5px] text-[#525D6C]">{metric.note}</p>
             </div>
           ))}
@@ -35,7 +41,7 @@ export function ProofMetrics() {
       </div>
 
       {/* Editorial About Split */}
-      <div className="max-w-[1380px] mx-auto px-5 sm:px-8 py-18 sm:py-24">
+      <div className="max-w-[1380px] mx-auto px-5 sm:px-8 py-14 sm:py-20 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-0 items-stretch">
           {/* Left clean image (keeps sharp radius as before) */}
           <div className="lg:col-span-5 lg:pr-12 flex items-center">

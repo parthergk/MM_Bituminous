@@ -21,7 +21,7 @@ export function HomeClient() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0E1116] text-[#0E1116]">
+    <div className="min-h-screen overflow-x-clip bg-[#0E1116] text-[#0E1116]">
       <Navbar onOpenQuote={handleOpenQuote} />
 
       <main>

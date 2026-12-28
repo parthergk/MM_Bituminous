@@ -63,7 +63,7 @@ export function HeroMovara({ onOpenQuote }) {
     <section
       ref={sectionRef}
       id="top"
-      className="relative min-h-screen w-full bg-[#0E1116] text-white overflow-hidden flex flex-col justify-between pt-20 pb-7 sm:pb-9"
+      className="relative min-h-[100svh] w-full bg-[#0E1116] text-white overflow-hidden flex flex-col justify-between pt-20 pb-7 sm:pb-9"
     >
       {/* Background moody tanker photography (parallax layer) */}
       <div className="absolute inset-0 overflow-hidden">
@@ -85,25 +85,25 @@ export function HeroMovara({ onOpenQuote }) {
         aria-hidden="true"
         className="pointer-events-none select-none absolute inset-x-0 top-[46%] -translate-y-1/2 flex justify-center overflow-hidden px-2 will-change-transform"
       >
-        <span className="font-display font-bold uppercase tracking-[0.04em] text-white/[0.10] text-[clamp(4rem,13.8vw,14rem)] leading-none whitespace-nowrap">
+        <span className="font-display font-bold uppercase tracking-[0.04em] text-white/[0.10] text-[clamp(2.4rem,13.5vw,14rem)] leading-none whitespace-nowrap">
           MM EMULSION
         </span>
       </div>
 
       {/* Bottom Movara-inspired split headline & CTA row */}
-      <div className="relative z-10 w-full px-3 sm:px-6 lg:px-8 mt-auto pt-36 sm:pt-48">
-        <div className="max-w-[1380px] mx-auto px-5 sm:px-6">
+      <div className="relative z-10 w-full px-3 sm:px-6 lg:px-8 mt-auto pt-24 sm:pt-44">
+        <div className="max-w-[1380px] mx-auto px-4 sm:px-6">
           {/* Eyebrow */}
           <div className="flex items-center gap-2.5 mb-3 animate-fade-up">
             <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
-            <span className="font-mono-tech text-[10.5px] sm:text-[11px] font-medium uppercase tracking-[0.16em] text-white/80">
+            <span className="font-mono-tech text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.14em] sm:tracking-[0.16em] text-white/80">
               {COMPANY.certifications}
             </span>
           </div>
 
-          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 lg:gap-12">
+          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 sm:gap-8 lg:gap-12">
             <div className="animate-fade-up">
-              <h1 className="font-display font-semibold text-white text-[clamp(2.5rem,5vw,4.75rem)] leading-[1.02] tracking-[-0.03em]">
+              <h1 className="font-display font-semibold text-white text-[clamp(2.15rem,5vw,4.75rem)] leading-[1.03] tracking-[-0.03em]">
                 <span className="block sm:whitespace-nowrap">Bitumen that keeps</span>
                 <span className="block sm:whitespace-nowrap">highways moving.</span>
               </h1>

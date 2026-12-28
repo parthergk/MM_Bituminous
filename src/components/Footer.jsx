@@ -165,9 +165,9 @@ export function Footer({ onOpenQuote }) {
           <img
             src="/images/MM roadmark.png"
             alt="MM Bituminous Products"
-            className="h-[8.8vw] sm:h-[9.5vw] w-auto object-contain shrink-0"
+            className="h-[8.2vw] sm:h-[9.5vw] w-auto object-contain shrink-0"
           />
-          <span className="font-display font-bold uppercase tracking-[-0.03em] leading-[0.86] text-[#EFEFEF] text-[11.2vw] sm:text-[12.2vw] whitespace-nowrap">
+          <span className="font-display font-bold uppercase tracking-[-0.03em] leading-[0.86] text-[#EFEFEF] text-[10.6vw] sm:text-[12.2vw] whitespace-nowrap">
             BITUMINOUS
           </span>
         </div>

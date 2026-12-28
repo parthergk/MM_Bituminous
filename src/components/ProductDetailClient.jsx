@@ -13,7 +13,7 @@ export function ProductDetailClient({ product }) {
   const otherProducts = EMULSION_PRODUCTS.filter((p) => p.id !== product.id);
 
   return (
-    <div className="min-h-screen bg-[#0E1116] text-[#0E1116]">
+    <div className="min-h-screen overflow-x-clip bg-[#0E1116] text-[#0E1116]">
       <Navbar onOpenQuote={() => setQuoteOpen(true)} />
 
       {/* Dark asphalt product header */}
@@ -106,26 +106,26 @@ export function ProductDetailClient({ product }) {
                 <div className="font-mono-tech text-[11px] uppercase tracking-[0.18em] text-[#525D6C] mb-3">
                   Technical Specification Table
                 </div>
-                <div className="overflow-x-auto spec-scroll border border-neutral-200">
+                <div className="overflow-x-auto spec-scroll border border-neutral-300/80">
                   <table className="w-full text-left border-collapse">
                     <thead>
                       <tr className="bg-[#0E1116] text-white">
-                        <th className="py-4 px-5 text-[13px] font-semibold tracking-[0.02em]">
+                        <th className="py-3 px-3.5 sm:py-4 sm:px-5 text-[12px] sm:text-[13px] font-semibold tracking-[0.02em]">
                           Properties (As per {product.standard})
                         </th>
-                        <th className="py-4 px-5 text-[13px] font-semibold tracking-[0.02em] text-right whitespace-nowrap">
-                          Specification Requirement
+                        <th className="py-3 px-3.5 sm:py-4 sm:px-5 text-[12px] sm:text-[13px] font-semibold tracking-[0.02em] text-right whitespace-nowrap">
+                          Requirement
                         </th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-neutral-200">
+                    <tbody className="divide-y divide-neutral-300/70">
                       {product.specs.map((row, idx) => (
                         <tr
                           key={row.property}
                           className={idx % 2 === 1 ? 'bg-[#E4E5E7]' : 'bg-[#EFEFEF]'}
                         >
-                          <td className="py-4 px-5 text-[14px] text-[#222934]">{row.property}</td>
-                          <td className="py-4 px-5 text-[14px] font-mono-tech font-semibold text-[#0E1116] text-right whitespace-nowrap">
+                          <td className="py-3 px-3.5 sm:py-4 sm:px-5 text-[12.5px] sm:text-[14px] text-[#0E1116]">{row.property}</td>
+                          <td className="py-3 px-3.5 sm:py-4 sm:px-5 text-[12.5px] sm:text-[14px] font-mono-tech font-semibold text-[#0E1116] text-right whitespace-nowrap">
                             {row.requirement}
                           </td>
                         </tr>
