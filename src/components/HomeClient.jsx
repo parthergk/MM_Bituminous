@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { Navbar } from './Navbar';
 import { HeroMovara } from './HeroMovara';
 import { ProofMetrics } from './ProofMetrics';
+import { ExecutionStandards } from './ExecutionStandards';
 import { ProductSpecs } from './ProductSpecs';
 import { QcLabKuka } from './QcLabKuka';
 import { ProcessPillars } from './ProcessPillars';
@@ -26,6 +27,7 @@ export function HomeClient() {
       <main>
         <HeroMovara onOpenQuote={handleOpenQuote} />
         <ProofMetrics />
+        <ExecutionStandards />
         <ProductSpecs onOpenQuote={handleOpenQuote} />
         <QcLabKuka />
         <ProcessPillars />
