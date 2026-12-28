@@ -104,13 +104,10 @@ export function ProductSpecs() {
     <section
       id="products"
       ref={trackRef}
-      className="relative bg-[#0E1116] text-white border-b border-white/10 h-[300svh] lg:h-[340vh]"
+      className="relative bg-[#0A0C0F] text-white border-b border-white/10 h-[300svh] lg:h-[340vh]"
     >
       {/* Sticky full-viewport frame on ALL screen sizes (uses svh for mobile bar stability) */}
       <div className="sticky top-0 h-[100svh] flex flex-col justify-center overflow-hidden pt-16 pb-6 lg:py-20">
-        {/* Subtle asphalt grain matching Hero */}
-        <div className="absolute inset-0 asphalt-grain opacity-60 pointer-events-none" />
-
         <div className="relative z-10 w-full max-w-[1380px] mx-auto px-5 sm:px-8">
           {/* Title-only editorial header */}
           <div className="mb-5 sm:mb-8 lg:mb-12 flex items-end justify-between gap-4">
@@ -138,7 +135,7 @@ export function ProductSpecs() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-0 items-stretch">
             {/* Left: pinned cross-fading industrial visual */}
             <div className="lg:col-span-5 lg:pr-12 flex flex-col justify-between">
-              <div className="relative w-full overflow-hidden bg-[#0E1116] aspect-[16/9] sm:aspect-[4/3]">
+              <div className="relative w-full overflow-hidden bg-[#0A0C0F] aspect-[16/9] sm:aspect-[4/3]">
                 {EMULSION_PRODUCTS.map((item, idx) => {
                   const media = GRADE_MEDIA[item.id] || GRADE_MEDIA['ss-1'];
                   const isActive = idx === activeIndex;
@@ -154,7 +151,7 @@ export function ProductSpecs() {
                   );
                 })}
 
-                <div className="absolute inset-x-0 bottom-0 h-28 sm:h-36 bg-gradient-to-t from-[#0E1116]/95 via-[#0E1116]/65 to-transparent pointer-events-none" />
+                <div className="absolute inset-x-0 bottom-0 h-28 sm:h-36 bg-gradient-to-t from-[#0A0C0F]/95 via-[#0A0C0F]/65 to-transparent pointer-events-none" />
 
                 {/* Minimal spec strip anchored along bottom edge */}
                 <div className="absolute inset-x-0 bottom-0 z-10 px-4 sm:px-5 py-3 sm:py-4 flex items-end justify-between gap-4">
@@ -273,10 +270,10 @@ export function ProductSpecs() {
                     })}
                   </div>
 
-                  {/* Subtle bottom fade into #0E1116 so scrolling rows emerge cleanly */}
+                  {/* Subtle bottom fade into #0A0C0F so scrolling rows emerge cleanly */}
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-x-0 bottom-0 h-14 lg:h-24 bg-gradient-to-t from-[#0E1116] via-[#0E1116]/75 to-transparent"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 h-14 lg:h-24 bg-gradient-to-t from-[#0A0C0F] via-[#0A0C0F]/75 to-transparent"
                   />
                 </div>
 

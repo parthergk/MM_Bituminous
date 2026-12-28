@@ -30,12 +30,6 @@ html {
   font-family: var(--font-mono);
 }
 
-/* Subtle industrial grain overlay for hero & dark bands */
-.asphalt-grain {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
-  background-size: 24px 24px;
-}
-
 /* KUKA-inspired precision corner-bracket frame */
 .tech-brackets {
   position: relative;

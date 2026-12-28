@@ -47,7 +47,7 @@ export function ProofMetrics() {
           <div className="lg:col-span-5 lg:pr-12 flex items-center">
             <div className="w-full overflow-hidden bg-[#0E1116]">
               <img
-                src="/images/highway-paving.jpg"
+                src="/images/about.png"
                 alt="Freshly laid jet-black bituminous highway surface with articulated steel roller and civil engineers"
                 className="w-full aspect-[4/3] lg:aspect-[5/4] object-cover object-center"
               />

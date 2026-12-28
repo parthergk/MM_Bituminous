@@ -18,7 +18,6 @@ export function ProductDetailClient({ product }) {
 
       {/* Dark asphalt product header */}
       <section className="relative bg-[#0E1116] text-white pt-28 sm:pt-32 pb-16 sm:pb-20 overflow-hidden border-b border-white/10">
-        <div className="absolute inset-0 asphalt-grain opacity-60 pointer-events-none" />
         <div className="relative z-10 max-w-[1380px] mx-auto px-5 sm:px-8">
           <Link
             href="/#products"
