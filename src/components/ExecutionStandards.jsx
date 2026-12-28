@@ -6,7 +6,7 @@ const PILLAR_ICONS = [Target, Shield, Cpu, Leaf];
 
 export function ExecutionStandards() {
   return (
-    <section className="bg-[#EFEFEF] text-[#0E1116] py-20 sm:py-24">
+    <section className="bg-[#EFEFEF] text-[#0E1116]  pb-40 sm:pb-48 pt-20 sm:pt-24">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>

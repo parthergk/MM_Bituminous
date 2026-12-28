@@ -22,7 +22,7 @@ export function QcLabKuka() {
   }, [selectedImage]);
 
   return (
-    <section id="lab" className="scroll-mt-20 bg-[#EFEFEF] text-[#0E1116] py-20 sm:py-26 border-b border-neutral-300/70">
+    <section id="lab" className="scroll-mt-20 bg-[#EFEFEF] text-[#0E1116] pb-20 sm:pb-26 pt-40 sm:pt-48 border-b border-neutral-300/70">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
         {/* KUKA-inspired minimalist precision engineering hero card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pb-12 border-b border-neutral-300/60">
