@@ -8,12 +8,11 @@ import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
 export function Footer({ onOpenQuote }) {
   return (
     <>
-      {/* Standalone dark CTA section outside the footer (exact same layout) */}
-      <section className="relative bg-[#0E1116] text-white py-16 sm:py-20 overflow-hidden">
-        <div className="absolute inset-0 asphalt-grain opacity-50 pointer-events-none" />
-        <div className="relative z-10 max-w-[1380px] mx-auto px-5 sm:px-8 flex flex-col lg:flex-row lg:items-start justify-between gap-8 lg:gap-12">
+      {/* Standalone open CTA section outside the footer (inherits light #EFEFEF page canvas) */}
+      <section className="relative bg-[#EFEFEF] text-[#0E1116] py-16 sm:py-20 border-t border-neutral-300/70">
+        <div className="max-w-[1380px] mx-auto px-5 sm:px-8 flex flex-col lg:flex-row lg:items-start justify-between gap-8 lg:gap-12">
           <div className="max-w-xl">
-            <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.12] tracking-[-0.025em] text-white">
+            <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.12] tracking-[-0.025em] text-[#0E1116]">
               Need bitumen emulsion supply for your next highway tender?
             </h2>
 
@@ -21,7 +20,7 @@ export function Footer({ onOpenQuote }) {
               <button
                 type="button"
                 onClick={() => onOpenQuote()}
-                className="group inline-flex items-center justify-center gap-2 px-4 py-1.5 bg-[#EFEFEF] text-[#0E1116] text-[12px] sm:text-[12.5px] font-semibold tracking-[0.01em] hover:bg-[#C41E22] hover:text-[#EFEFEF] transition-colors cursor-pointer whitespace-nowrap"
+                className="group inline-flex items-center justify-center gap-2 px-4 py-1.5 bg-[#0E1116] text-[#EFEFEF] text-[12px] sm:text-[12.5px] font-semibold tracking-[0.01em] hover:bg-[#C41E22] hover:text-[#EFEFEF] transition-colors cursor-pointer whitespace-nowrap"
               >
                 <span>Request a Quote</span>
                 <ArrowRight
@@ -32,7 +31,7 @@ export function Footer({ onOpenQuote }) {
 
               <a
                 href={`tel:${COMPANY.rawPhones[0]}`}
-                className="inline-flex items-center justify-center gap-1.5 px-4 py-1.5 border border-white/25 text-white text-[12px] sm:text-[12.5px] font-medium hover:border-[#C41E22] hover:text-[#EFEFEF] transition-colors whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-1.5 px-4 py-1.5 border border-[#0E1116]/25 text-[#0E1116] text-[12px] sm:text-[12.5px] font-medium hover:border-[#C41E22] hover:text-[#C41E22] transition-colors whitespace-nowrap"
               >
                 <Phone size={12} className="text-[#C41E22]" />
                 <span>{COMPANY.phones[0]}</span>
@@ -40,7 +39,7 @@ export function Footer({ onOpenQuote }) {
             </div>
           </div>
 
-          <p className="text-[15px] sm:text-[15.5px] leading-[1.65] text-[#D4D8DF] max-w-[440px] lg:ml-auto lg:text-right lg:pt-1">
+          <p className="text-[15px] sm:text-[15.5px] leading-[1.65] text-[#525D6C] max-w-[440px] lg:ml-auto lg:text-right lg:pt-1">
             Request direct plant pricing for bulk bitumen tanker loads or 200L steel drums,
             dispatched from Karnal with full IS 8887 lab test certificates and dependable on-site
             scheduling.
