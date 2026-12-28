@@ -7,22 +7,11 @@ import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
 
 export function Footer({ onOpenQuote }) {
   return (
-    <footer id="contact" className="scroll-mt-20 bg-[#0E1116] text-white">
-      {/* Subtle dashed red highway line strip along the top edge of the footer */}
-      <div className="h-[3px] w-full bg-[#0E1116] relative overflow-hidden">
-        <div
-          className="absolute inset-0 opacity-90"
-          style={{
-            backgroundImage:
-              'repeating-linear-gradient(90deg, #C41E22 0px, #C41E22 28px, transparent 28px, transparent 52px)',
-          }}
-        />
-      </div>
-
-      {/* Main Dark Footer Content */}
-      <div className="max-w-[1380px] mx-auto px-5 sm:px-8 pt-16 sm:pt-20 pb-10">
-        {/* Footer CTA — title + compact buttons on left, aligned subtitle on right */}
-        <div className="mb-14 flex flex-col lg:flex-row lg:items-start justify-between gap-8 lg:gap-12">
+    <>
+      {/* Standalone dark CTA section outside the footer (exact same layout) */}
+      <section className="relative bg-[#0E1116] text-white py-16 sm:py-20 overflow-hidden">
+        <div className="absolute inset-0 asphalt-grain opacity-50 pointer-events-none" />
+        <div className="relative z-10 max-w-[1380px] mx-auto px-5 sm:px-8 flex flex-col lg:flex-row lg:items-start justify-between gap-8 lg:gap-12">
           <div className="max-w-xl">
             <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.12] tracking-[-0.025em] text-white">
               Need bitumen emulsion supply for your next highway tender?
@@ -57,8 +46,23 @@ export function Footer({ onOpenQuote }) {
             scheduling.
           </p>
         </div>
+      </section>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-14 border-b border-white/10">
+      <footer id="contact" className="scroll-mt-20 bg-[#0E1116] text-white">
+        {/* Subtle dashed red highway line strip along the top edge of the footer */}
+        <div className="h-[3px] w-full bg-[#0E1116] relative overflow-hidden">
+          <div
+            className="absolute inset-0 opacity-90"
+            style={{
+              backgroundImage:
+                'repeating-linear-gradient(90deg, #C41E22 0px, #C41E22 28px, transparent 28px, transparent 52px)',
+            }}
+          />
+        </div>
+
+        {/* Main Dark Footer Content */}
+        <div className="max-w-[1380px] mx-auto px-5 sm:px-8 pt-16 sm:pt-20 pb-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-14 border-b border-white/10">
           {/* Plant Details */}
           <div className="lg:col-span-5 space-y-5">
             <div>
@@ -180,6 +184,7 @@ export function Footer({ onOpenQuote }) {
           </span>
         </div>
       </div>
-    </footer>
+      </footer>
+    </>
   );
 }
