@@ -92,7 +92,7 @@ export function HeroMovara({ onOpenQuote }) {
 
       {/* Bottom Movara-inspired split headline & CTA row */}
       <div className="relative z-10 w-full px-3 sm:px-6 lg:px-8 mt-auto pt-24 sm:pt-44">
-        <div className="max-w-[1380px] mx-auto px-4 sm:px-6">
+        <div className="max-w-[1380px] mx-auto ">
           {/* Eyebrow */}
           <div className="flex items-center gap-2.5 mb-3 animate-fade-up">
             <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
