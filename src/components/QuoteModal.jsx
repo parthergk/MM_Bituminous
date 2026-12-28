@@ -60,6 +60,7 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
       aria-label="Request a Quote"
     >
       <div
+        data-lenis-prevent
         className="bg-[#EFEFEF] text-[#0E1116] w-full max-w-xl shadow-2xl max-h-[92vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
