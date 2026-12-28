@@ -281,15 +281,7 @@ export function ProductSpecs() {
                 </div>
 
                 {/* Bottom utility line */}
-                <div className="mt-3 sm:mt-5 pt-3 sm:pt-4 border-t border-white/10 flex items-center justify-between gap-3 text-[12px] sm:text-[12.5px]">
-                  <span className="font-mono-tech text-[9.5px] sm:text-[10.5px] uppercase tracking-[0.12em] sm:tracking-[0.16em] text-white/45 truncate">
-                    <span className="sm:hidden">Scroll · Tap for specs</span>
-                    <span className="hidden sm:inline">
-                      {activeIndex < TOTAL_ITEMS - 1
-                        ? 'Scroll to explore grades · Click to open specs'
-                        : 'Final grade · Continue scrolling for QC Lab'}
-                    </span>
-                  </span>
+                <div className="mt-3 sm:mt-5 pt-3 sm:pt-4 border-t border-white/10 flex items-center justify-end gap-3 text-[12px] sm:text-[12.5px]">
                   <Link
                     href={`/products/${activeProduct.id}`}
                     className="inline-flex items-center gap-1.5 sm:gap-2 text-white/90 hover:text-[#C41E22] transition-colors font-medium shrink-0"
