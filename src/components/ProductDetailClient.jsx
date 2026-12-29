@@ -66,6 +66,14 @@ export function ProductDetailClient({ product }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             {/* Overview & Applications */}
             <div className="lg:col-span-5">
+              <div className="w-full overflow-hidden bg-[#0A0C0F] aspect-[4/3] mb-8">
+                <img
+                  src={product.image}
+                  alt={`${product.name} — ${product.category}`}
+                  className="w-full h-full object-cover object-center"
+                />
+              </div>
+
               <div className="font-mono-tech text-[11px] uppercase tracking-[0.18em] text-[#C41E22] font-semibold">
                 Engineering Overview
               </div>

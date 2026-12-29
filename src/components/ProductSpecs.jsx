@@ -5,14 +5,6 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { EMULSION_PRODUCTS } from '../data/products';
 
-const GRADE_MEDIA = {
-  pmb: { src: '/images/highway-paving.jpg', position: 'object-center' },
-  'rs-1': { src: '/images/hero-tanker.png', position: 'object-center' },
-  'ss-1': { src: '/images/emulsion-drums.jpg', position: 'object-center' },
-  ms: { src: '/images/lab-precision.jpg', position: 'object-center' },
-  'cold-mix': { src: '/images/highway-paving.jpg', position: 'object-right' },
-};
-
 const DESKTOP_ROW_HEIGHT = 112;
 const MOBILE_ROW_HEIGHT = 84;
 const TOTAL_ITEMS = EMULSION_PRODUCTS.length;
@@ -137,14 +129,13 @@ export function ProductSpecs() {
             <div className="lg:col-span-5 lg:pr-12 flex flex-col justify-between">
               <div className="relative w-full overflow-hidden bg-[#0A0C0F] aspect-[16/9] sm:aspect-[4/3]">
                 {EMULSION_PRODUCTS.map((item, idx) => {
-                  const media = GRADE_MEDIA[item.id] || GRADE_MEDIA['ss-1'];
                   const isActive = idx === activeIndex;
                   return (
                     <img
                       key={item.id}
-                      src={media.src}
+                      src={item.image}
                       alt={`${item.name} — ${item.category}`}
-                      className={`absolute inset-0 w-full h-full object-cover ${media.position} transition-all duration-500 ease-out ${
+                      className={`absolute inset-0 w-full h-full object-cover object-center transition-all duration-500 ease-out ${
                         isActive ? 'opacity-100 scale-100' : 'opacity-0 scale-[1.03]'
                       }`}
                     />
@@ -208,11 +199,11 @@ export function ProductSpecs() {
                   />
                 </div>
 
-                {/* Clipping window: 2 rows on mobile (168px), 3 rows on desktop (336px) */}
-                <div className="relative h-[168px] lg:h-[336px] overflow-hidden lg:border-t border-white/12">
+                {/* Clipping window: 3 rows on mobile (252px), 3 rows on desktop (336px) */}
+                <div className="relative h-[252px] lg:h-[336px] overflow-hidden lg:border-t border-white/12">
                   <div
                     ref={listInnerRef}
-                    className="divide-y divide-white/12 will-change-transform pb-[84px] lg:pb-[224px]"
+                    className="divide-y divide-white/12 will-change-transform pb-[168px] lg:pb-[224px]"
                   >
                     {EMULSION_PRODUCTS.map((item, idx) => {
                       const active = idx === activeIndex;
