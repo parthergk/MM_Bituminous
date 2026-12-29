@@ -24,20 +24,20 @@ export function QcLabKuka() {
   return (
     <section id="lab" className="scroll-mt-20 bg-[#EFEFEF] text-[#0E1116] pt-20 sm:pt-32 lg:pt-44 pb-16 sm:pb-20 lg:pb-26 border-b border-neutral-300/70">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
-        {/* KUKA-inspired minimalist precision engineering hero card */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pb-12 border-b border-neutral-300/60">
-          <div className="lg:col-span-5">
-            <div className="tech-brackets text-[#9AA3AF] p-6 sm:p-8 bg-[#EFEFEF]">
+        {/* KUKA-inspired balanced 50/50 precision engineering showcase */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch pb-12 border-b border-neutral-300/60">
+          <div className="lg:col-span-6 flex">
+            <div className="tech-brackets text-[#9AA3AF] p-6 sm:p-9 bg-[#EFEFEF] w-full flex flex-col justify-center">
               <div className="tech-brackets-inner">
                 <div className="font-mono-tech text-[10.5px] uppercase tracking-[0.2em] text-[#C41E22] font-semibold">
                   In-House QC Laboratory
                 </div>
-                <h2 className="mt-3 font-display font-medium text-[clamp(2rem,3.6vw,3.1rem)] leading-[1.06] tracking-[-0.03em] text-[#0E1116]">
+                <h2 className="mt-3 font-display font-medium text-[clamp(2rem,3.4vw,3rem)] leading-[1.06] tracking-[-0.03em] text-[#0E1116]">
                   Every batch.
                   <br />
                   Verified.
                 </h2>
-                <p className="mt-4 text-[14.5px] leading-[1.68] text-[#525D6C]">
+                <p className="mt-4 text-[14.5px] leading-[1.68] text-[#525D6C] max-w-[460px]">
                   To guarantee zero-deviation batch fidelity, our factory operates a certified,
                   instrument-mapped analytical testing laboratory monitoring viscosity, softening
                   point, penetration, and thermal aging on every dispatch.
@@ -61,12 +61,12 @@ export function QcLabKuka() {
             </div>
           </div>
 
-          <div className="lg:col-span-7 flex items-start gap-6 lg:gap-8">
-            <div className="relative bg-[#EAEAEA] overflow-hidden w-full">
+          <div className="lg:col-span-6 flex items-stretch gap-5 lg:gap-7">
+            <div className="relative bg-[#E4E5E7] overflow-hidden w-full min-h-[260px] lg:min-h-0">
               <img
                 src="/images/lab-precision.jpg"
                 alt="Precision brushed steel digital rotary viscometer testing glossy black bitumen emulsion in a studio lab setup"
-                className="w-full aspect-[16/9] object-cover object-center"
+                className="w-full h-full object-cover object-center aspect-[16/10] lg:aspect-auto"
               />
               <div className="absolute top-3 right-3 sm:top-4 sm:right-4 bg-[#EFEFEF]/90 backdrop-blur-xs px-2.5 py-1 sm:px-3 sm:py-1.5 font-mono-tech text-[9px] sm:text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#0E1116] border border-neutral-300/80">
                 Calibrated Daily · Zero Variance
@@ -112,35 +112,38 @@ export function QcLabKuka() {
                     subtitle: inst.description,
                   })
                 }
-                className="group text-left bg-[#E4E5E7] p-3.5 transition-colors flex flex-col cursor-pointer tech-brackets text-[#0E1116]/30 hover:text-[#C41E22]"
+                className="group text-left bg-[#EFEFEF] p-2.5 transition-colors flex flex-col cursor-pointer tech-brackets text-[#0E1116]/25 hover:text-[#C41E22]"
               >
                 <div className="tech-brackets-inner flex flex-col h-full text-[#0E1116]">
                   <div className="relative overflow-hidden bg-[#0E1116] aspect-[4/3]">
                     <img
                       src={inst.image}
                       alt={`${inst.name} ${inst.subtitle} inside MM Bituminous testing lab`}
-                      className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-cover object-center grayscale-[40%] contrast-[1.04] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500"
                     />
-                    <span className="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#0E1116]/80 backdrop-blur-xs font-mono-tech text-[9.5px] font-semibold tracking-[0.14em] text-white">
+                    <span className="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#EFEFEF]/90 backdrop-blur-xs border border-[#0E1116]/15 font-mono-tech text-[9.5px] font-semibold tracking-[0.14em] text-[#0E1116] group-hover:text-[#C41E22] group-hover:border-[#C41E22]/40 transition-colors">
                       {inst.code}
                     </span>
-                    <div className="absolute inset-0 bg-[#0E1116]/0 group-hover:bg-[#0E1116]/25 transition-colors flex items-center justify-center">
-                      <Maximize2
-                        size={18}
-                        className="text-white opacity-0 group-hover:opacity-100 transition-opacity"
-                      />
+
+                      <div className="absolute inset-0 bg-[#0E1116]/0 group-hover:bg-[#0E1116]/20 transition-colors flex items-center justify-center">
+                        <Maximize2
+                          size={18}
+                          className="text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                        />
+                      </div>
+                    </div>
+
+                    <div className="pt-3.5 pb-1 flex items-start justify-between gap-3">
+                      <div className="min-w-0">
+                        <h4 className="font-display font-medium text-[15px] text-[#0E1116] leading-snug">
+                          {inst.name}
+                        </h4>
+                        <p className="mt-1 font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#525D6C] group-hover:text-[#C41E22] transition-colors">
+                          {inst.parameter}
+                        </p>
+                      </div>
                     </div>
                   </div>
-
-                  <div className="pt-3.5 pb-1">
-                    <h4 className="font-display font-semibold text-[15px] text-[#0E1116] leading-snug">
-                      {inst.name}
-                    </h4>
-                    <p className="mt-1 font-mono-tech text-[10.5px] uppercase tracking-[0.12em] text-[#C41E22]">
-                      {inst.parameter}
-                    </p>
-                  </div>
-                </div>
               </button>
             ))}
           </div>

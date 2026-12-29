@@ -259,3 +259,42 @@ export const SUPPLY_STEPS = [
     detail: 'Reliable on-schedule dispatch directly from G.T. Road, Karnal to highway sites across North India.',
   },
 ];
+
+export const FAQS = [
+  {
+    id: 'grades',
+    question: 'Which bitumen emulsion grades do you manufacture?',
+    answer:
+      'We manufacture five engineered grades: MM PMB Emulsion (IS 8887:2018), MM RS-1, MM SS-1, MM MS (IS 8887:2017), and MM Cold Mix (PMGSY / PWD), covering expressway microsurfacing, tack and prime coats, premixing, and cold asphalt paving.',
+  },
+  {
+    id: 'testing',
+    question: 'How is batch quality verified before dispatch?',
+    answer:
+      'Every lot is tested in our in-house analytical QC laboratory across Brookfield DV2T, Tanaka ASP-6, Anton Paar PNR 12, and Scavini thermal oven stations, and ships with IS 8887 lab test certificates.',
+  },
+  {
+    id: 'packaging',
+    question: 'What packaging and supply formats are available?',
+    answer:
+      'We dispatch both bulk bitumen tanker loads and 200L steel drums directly from our automated Karnal plant, backed by 100+ MT/day production capacity.',
+  },
+  {
+    id: 'grade-selection',
+    question: 'Which grade should I choose for tack coat vs. prime coat?',
+    answer:
+      'Choose MM RS-1 (~15 min avg. setting time) for fast-breaking tack coats on primed or aged bituminous layers. Choose MM SS-1 (slow setting with deep capillary penetration) for prime coats on WMM and WBM bases.',
+  },
+  {
+    id: 'compliance',
+    question: 'Are your emulsions compliant with NHAI, PWD, and PMGSY norms?',
+    answer:
+      'Yes. MM Bituminous Products is ISO 9001 certified and BIS approved, producing batch-verified emulsions to IS 8887:2017, IS 8887:2018, and PMGSY/PWD tender specifications.',
+  },
+  {
+    id: 'quote',
+    question: 'How do I request pricing or schedule a dispatch?',
+    answer:
+      'Click Request a Quote, call our plant desk on +91 98179 76877 / +91 98178 76877, or email mmbitumen@gmail.com with your required grade, quantity, and site location.',
+  },
+];
