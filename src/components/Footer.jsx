@@ -4,6 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
 import { COMPANY, EMULSION_PRODUCTS } from '../data/products';
+import { InlineContactForm } from './InlineContactForm';
 
 export function Footer({ onOpenQuote }) {
   return (
@@ -39,11 +40,7 @@ export function Footer({ onOpenQuote }) {
             </div>
           </div>
 
-          <p className="text-[15px] sm:text-[15.5px] leading-[1.65] text-[#525D6C] max-w-[440px] lg:ml-auto lg:text-right lg:pt-1">
-            Request direct plant pricing for bulk bitumen tanker loads or 200L steel drums,
-            dispatched from Karnal with full IS 8887 lab test certificates and dependable on-site
-            scheduling.
-          </p>
+          <InlineContactForm />
         </div>
       </section>
 

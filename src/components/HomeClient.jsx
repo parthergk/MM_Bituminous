@@ -8,6 +8,7 @@ import { ExecutionStandards } from './ExecutionStandards';
 import { ProductSpecs } from './ProductSpecs';
 import { QcLabKuka } from './QcLabKuka';
 import { ProcessPillars } from './ProcessPillars';
+import { DispatchBanner } from './DispatchBanner';
 import { FaqSection } from './FaqSection';
 import { Footer } from './Footer';
 import { QuoteModal } from './QuoteModal';
@@ -32,6 +33,7 @@ export function HomeClient() {
         <ProductSpecs onOpenQuote={handleOpenQuote} />
         <QcLabKuka />
         <ProcessPillars />
+        <DispatchBanner />
         <FaqSection />
       </main>
 
