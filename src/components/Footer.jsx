@@ -13,7 +13,7 @@ export function Footer({ onOpenQuote }) {
       <section className="relative bg-[#EFEFEF] text-[#0E1116] py-16 sm:py-20 border-t border-neutral-300/70">
         <div className="max-w-[1380px] mx-auto px-5 sm:px-8 flex flex-col lg:flex-row lg:items-start justify-between gap-8 lg:gap-12">
           <div className="max-w-xl">
-            <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.12] tracking-[-0.025em] text-[#0E1116]">
+            <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.08] tracking-[-0.025em] text-[#0E1116]">
               Need bitumen emulsion supply for your next highway tender?
             </h2>
 
@@ -79,7 +79,7 @@ export function Footer({ onOpenQuote }) {
               >
                 <Phone size={14} className="text-[#C41E22]" />
                 <span>
-                  {COMPANY.rawPhones[0]}, {COMPANY.rawPhones[1]}
+                  {COMPANY.phones[0]}, {COMPANY.phones[1]}
                 </span>
               </a>
               <a
@@ -116,6 +116,11 @@ export function Footer({ onOpenQuote }) {
               <li>
                 <a href="/#process" className="hover:text-white transition-colors">
                   Supply Workflow
+                </a>
+              </li>
+              <li>
+                <a href="/#faq" className="hover:text-white transition-colors">
+                  FAQs
                 </a>
               </li>
             </ul>

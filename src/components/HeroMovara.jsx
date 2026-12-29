@@ -78,7 +78,7 @@ export function HeroMovara({ onOpenQuote }) {
           {/* Eyebrow */}
           <div className="flex items-center gap-2.5 mb-3 animate-fade-up">
             <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
-            <span className="font-mono-tech text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.14em] sm:tracking-[0.16em] text-white/85">
+            <span className="font-mono-tech text-[10.5px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-white/75">
               {COMPANY.certifications}
             </span>
           </div>
@@ -92,7 +92,7 @@ export function HeroMovara({ onOpenQuote }) {
             </div>
 
             <div className="w-full max-w-[360px] lg:ml-auto lg:pb-1 animate-fade-up-delay-1">
-              <p className="text-[13px] sm:text-[13.5px] leading-[1.58] text-[#D4D8DF]/90">
+              <p className="text-[13.5px] sm:text-[14.5px] leading-[1.6] text-[#D4D8DF]/90">
                 From highway paving to remote cold-mix roads, MM Emulsion delivers consistent
                 IS 8887 grades with on-time dispatch from Karnal.
               </p>

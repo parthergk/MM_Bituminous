@@ -66,6 +66,7 @@ export function Navbar({ onOpenQuote }) {
             onClick={() => setMobileOpen((prev) => !prev)}
             className="md:hidden p-1.5 text-white/85 hover:text-white transition-colors"
             aria-label={mobileOpen ? 'Close navigation' : 'Open navigation'}
+            aria-expanded={mobileOpen}
           >
             {mobileOpen ? <X size={20} /> : <Menu size={20} />}
           </button>

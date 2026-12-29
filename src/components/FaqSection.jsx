@@ -22,15 +22,15 @@ export function FaqSection() {
           <div className="lg:col-span-4 lg:sticky lg:top-28">
             <div className="flex items-center gap-2.5 mb-3">
               <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
-              <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.2em] text-[#525D6C] font-medium">
+              <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.18em] text-[#525D6C] font-medium">
                 FAQs
               </span>
             </div>
 
-            <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.1] tracking-[-0.025em] text-[#0E1116]">
-              Frequently Asked
+            <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.08] tracking-[-0.025em] text-[#0E1116]">
+              Frequently asked
               <br />
-              Questions.
+              questions.
             </h2>
           </div>
 

@@ -22,22 +22,25 @@ export function QcLabKuka() {
   }, [selectedImage]);
 
   return (
-    <section id="lab" className="scroll-mt-20 bg-[#EFEFEF] text-[#0E1116] pt-20 sm:pt-32 lg:pt-44 pb-16 sm:pb-20 lg:pb-26 border-b border-neutral-300/70">
+    <section id="lab" className="scroll-mt-20 bg-[#EFEFEF] text-[#0E1116] pt-20 sm:pt-24 lg:pt-28 pb-16 sm:pb-20 lg:pb-24 border-b border-neutral-300/70">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8">
         {/* KUKA-inspired balanced 50/50 precision engineering showcase */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch pb-12 border-b border-neutral-300/60">
           <div className="lg:col-span-6 flex">
             <div className="tech-brackets text-[#9AA3AF] p-6 sm:p-9 bg-[#EFEFEF] w-full flex flex-col justify-center">
               <div className="tech-brackets-inner">
-                <div className="font-mono-tech text-[10.5px] uppercase tracking-[0.2em] text-[#C41E22] font-semibold">
-                  In-House QC Laboratory
+                <div className="flex items-center gap-2.5 mb-3">
+                  <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
+                  <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.18em] text-[#525D6C] font-medium">
+                    In-House QC Laboratory
+                  </span>
                 </div>
-                <h2 className="mt-3 font-display font-medium text-[clamp(2rem,3.4vw,3rem)] leading-[1.06] tracking-[-0.03em] text-[#0E1116]">
+                <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.08] tracking-[-0.025em] text-[#0E1116]">
                   Every batch.
                   <br />
                   Verified.
                 </h2>
-                <p className="mt-4 text-[14.5px] leading-[1.68] text-[#525D6C] max-w-[460px]">
+                <p className="mt-4 text-[14.5px] sm:text-[15px] leading-[1.65] text-[#525D6C] max-w-[460px]">
                   To guarantee zero-deviation batch fidelity, our factory operates a certified,
                   instrument-mapped analytical testing laboratory monitoring viscosity, softening
                   point, penetration, and thermal aging on every dispatch.
@@ -94,8 +97,8 @@ export function QcLabKuka() {
         {/* Authentic 4-Instrument Grid framed with KUKA corner brackets */}
         <div className="mt-10">
           <div className="flex items-center gap-2.5 mb-7">
-            <span className="w-1.5 h-1.5 bg-[#C41E22] inline-block shrink-0" />
-            <span className="font-mono-tech text-[10.5px] uppercase tracking-[0.18em] text-[#525D6C]">
+            <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
+            <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.18em] text-[#525D6C] font-medium">
               Actual Plant Instrumentation · 04 Calibrated Stations
             </span>
           </div>
@@ -135,9 +138,9 @@ export function QcLabKuka() {
 
                     <div className="pt-3.5 pb-1 flex items-start justify-between gap-3">
                       <div className="min-w-0">
-                        <h4 className="font-display font-medium text-[15px] text-[#0E1116] leading-snug">
+                        <h3 className="font-display font-medium text-[15px] text-[#0E1116] leading-snug">
                           {inst.name}
-                        </h4>
+                        </h3>
                         <p className="mt-1 font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#525D6C] group-hover:text-[#C41E22] transition-colors">
                           {inst.parameter}
                         </p>
@@ -163,7 +166,7 @@ export function QcLabKuka() {
             className="bg-[#EFEFEF] max-w-3xl w-full p-4 sm:p-6 shadow-2xl relative"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-start justify-between gap-4 pb-4 border-b border-neutral-200">
+            <div className="flex items-start justify-between gap-4 pb-4 border-b border-neutral-300/80">
               <div>
                 <h4 className="font-display font-semibold text-lg text-[#0E1116]">
                   {selectedImage.title}

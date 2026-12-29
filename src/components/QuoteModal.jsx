@@ -102,23 +102,23 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#C41E22] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#A5161A] transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-4 py-1.5 bg-[#C41E22] text-white text-[12px] sm:text-[12.5px] font-semibold tracking-[0.01em] hover:bg-[#A5161A] transition-colors"
               >
-                <MessageCircle size={15} />
+                <MessageCircle size={13} />
                 <span>Send on WhatsApp</span>
               </a>
               <a
                 href={`mailto:${COMPANY.email}?subject=${mailSubject}&body=${mailBody}`}
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#0E1116] text-white text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#C41E22] transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-4 py-1.5 bg-[#0E1116] text-white text-[12px] sm:text-[12.5px] font-semibold tracking-[0.01em] hover:bg-[#C41E22] transition-colors"
               >
-                <Mail size={15} />
+                <Mail size={13} />
                 <span>Send via Email</span>
               </a>
               <a
                 href={`tel:${COMPANY.rawPhones[0]}`}
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 border border-neutral-300 text-[#0E1116] text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:border-[#0E1116] transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-4 py-1.5 border border-[#0E1116]/25 text-[#0E1116] text-[12px] sm:text-[12.5px] font-medium hover:border-[#C41E22] hover:text-[#C41E22] transition-colors"
               >
-                <Phone size={15} />
+                <Phone size={13} />
                 <span>Call {COMPANY.phones[0]}</span>
               </a>
             </div>
@@ -247,11 +247,11 @@ export function QuoteModal({ open, initialGrade = '', onClose }) {
 
             <div className="pt-2 flex items-center justify-between gap-4">
               <span className="text-[11.5px] text-[#525D6C]">
-                Or call {COMPANY.rawPhones[0]} directly
+                Or call {COMPANY.phones[0]} directly
               </span>
               <button
                 type="submit"
-                className="px-6 py-3 bg-[#C41E22] text-white text-[12.5px] font-semibold uppercase tracking-[0.07em] hover:bg-[#A5161A] transition-colors cursor-pointer"
+                className="px-4 py-1.5 bg-[#C41E22] text-white text-[12px] sm:text-[12.5px] font-semibold tracking-[0.01em] hover:bg-[#A5161A] transition-colors cursor-pointer"
               >
                 Prepare Quote Request
               </button>

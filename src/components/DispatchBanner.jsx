@@ -33,12 +33,12 @@ export function DispatchBanner() {
 
       {/* Top-left overlaid title */}
       <div className="relative z-10 w-full max-w-[1380px] mx-auto px-5 sm:px-8 pt-9 sm:pt-14 lg:pt-16">
-        <h2 className="font-display font-medium text-[clamp(1.65rem,3vw,2.5rem)] leading-[1.08] tracking-[-0.025em] text-white max-w-2xl">
+        <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.08] tracking-[-0.025em] text-white max-w-2xl">
           Built for Indian highways.
           <br />
           Ready at every site.
         </h2>
-        <p className="mt-2.5 sm:mt-3 text-[13.5px] sm:text-[15.5px] leading-[1.55] text-white/75 max-w-[300px] sm:max-w-xl">
+        <p className="mt-2.5 sm:mt-3 text-[14px] sm:text-[15px] leading-[1.6] text-white/75 max-w-[300px] sm:max-w-xl">
           Direct dispatch from our Karnal plant across North India.
         </p>
       </div>

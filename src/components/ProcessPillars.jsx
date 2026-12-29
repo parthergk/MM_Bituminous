@@ -93,13 +93,13 @@ export function ProcessPillars() {
         <div className="w-full max-w-[1380px] mx-auto px-5 sm:px-8">
           <div className="mb-7 sm:mb-10 lg:mb-14 flex items-end justify-between gap-4">
             <div>
-              <div className="flex items-center gap-2 sm:gap-2.5 mb-2 sm:mb-3">
+              <div className="flex items-center gap-2.5 mb-2.5 sm:mb-3">
                 <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
-                <span className="font-mono-tech text-[10px] sm:text-[11px] uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#525D6C] font-medium">
+                <span className="font-mono-tech text-[10.5px] sm:text-[11px] uppercase tracking-[0.18em] text-[#525D6C] font-medium">
                   Supply Workflow
                 </span>
               </div>
-              <h2 className="font-display font-medium text-[clamp(1.5rem,3vw,2.5rem)] leading-[1.1] tracking-[-0.025em] text-[#0E1116]">
+              <h2 className="font-display font-medium text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.08] tracking-[-0.025em] text-[#0E1116]">
                 From tender spec to site dispatch.
               </h2>
             </div>
@@ -196,7 +196,7 @@ export function ProcessPillars() {
                       </span>
 
                       <h3
-                        className={`mt-0.5 lg:mt-4 font-display font-semibold text-[16px] sm:text-[17.5px] lg:text-[18px] leading-snug transition-colors ${
+                        className={`mt-0.5 lg:mt-4 font-display font-medium text-[16px] sm:text-[18px] leading-snug transition-colors ${
                           isActive
                             ? 'text-[#0E1116]'
                             : isReached

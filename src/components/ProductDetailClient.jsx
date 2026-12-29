@@ -50,10 +50,10 @@ export function ProductDetailClient({ product }) {
               <button
                 type="button"
                 onClick={() => setQuoteOpen(true)}
-                className="inline-flex items-center gap-2.5 px-6 py-3 bg-[#EFEFEF] text-[#0E1116] text-[12.5px] font-semibold uppercase tracking-[0.06em] hover:bg-[#C41E22] hover:text-[#EFEFEF] transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 px-4 py-1.5 bg-[#EFEFEF] text-[#0E1116] text-[12px] sm:text-[12.5px] font-semibold tracking-[0.01em] hover:bg-[#C41E22] hover:text-[#EFEFEF] transition-colors cursor-pointer"
               >
                 <span>Request Quote</span>
-                <ArrowRight size={15} />
+                <ArrowRight size={13} />
               </button>
             </div>
           </div>
@@ -77,7 +77,7 @@ export function ProductDetailClient({ product }) {
               <div className="font-mono-tech text-[11px] uppercase tracking-[0.18em] text-[#C41E22] font-semibold">
                 Engineering Overview
               </div>
-              <p className="mt-4 text-[15.5px] leading-[1.72] text-[#3F4957]">
+              <p className="mt-4 text-[14.5px] sm:text-[15px] leading-[1.68] text-[#525D6C]">
                 {product.description}
               </p>
 
@@ -92,7 +92,7 @@ export function ProductDetailClient({ product }) {
               </div>
 
               {/* Field applications */}
-              <div className="mt-10 pt-8 border-t border-neutral-200">
+              <div className="mt-10 pt-8 border-t border-neutral-300/80">
                 <div className="font-mono-tech text-[11px] uppercase tracking-[0.16em] text-[#525D6C] mb-4">
                   Primary Field Applications
                 </div>
@@ -169,7 +169,7 @@ export function ProductDetailClient({ product }) {
           </div>
 
           {/* Other Emulsion Grades */}
-          <div className="mt-20 pt-14 border-t border-neutral-200">
+          <div className="mt-20 pt-14 border-t border-neutral-300/80">
             <div className="font-mono-tech text-[11px] uppercase tracking-[0.18em] text-[#525D6C] mb-6">
               Explore Other Grades
             </div>

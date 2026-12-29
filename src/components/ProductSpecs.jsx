@@ -104,13 +104,13 @@ export function ProductSpecs() {
           {/* Title-only editorial header */}
           <div className="mb-5 sm:mb-8 lg:mb-12 flex items-end justify-between gap-4">
             <div>
-              <div className="flex items-center gap-2 sm:gap-2.5 mb-2 sm:mb-3">
+              <div className="flex items-center gap-2.5 mb-2.5 sm:mb-3">
                 <span className="w-2 h-2 bg-[#C41E22] inline-block shrink-0" />
-                <span className="font-mono-tech text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-white/70">
+                <span className="font-mono-tech text-[10.5px] sm:text-[11px] font-medium uppercase tracking-[0.18em] text-white/75">
                   Emulsion Portfolio
                 </span>
               </div>
-              <h2 className="font-display font-medium text-white text-[clamp(1.45rem,3vw,2.65rem)] leading-[1.08] tracking-[-0.025em] max-w-[660px]">
+              <h2 className="font-display font-medium text-white text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.08] tracking-[-0.025em] max-w-[660px]">
                 The right emulsion for every pavement layer.
               </h2>
             </div>
