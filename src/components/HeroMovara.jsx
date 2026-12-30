@@ -98,17 +98,16 @@ export function HeroMovara({ onOpenQuote }) {
               </p>
 
               <div className="mt-4 sm:mt-5">
-                <button
-                  type="button"
-                  onClick={() => onOpenQuote()}
-                  className="group w-full flex items-center justify-between pb-2.5 border-b border-white/25 hover:border-white/60 text-[13px] font-medium tracking-[0.02em] text-white transition-colors cursor-pointer"
+                <a
+                  href="#products"
+                  className="group w-full flex items-center justify-between pb-2.5 border-b border-white/25 hover:border-white/60 text-[13px] font-medium tracking-[0.02em] text-white transition-colors"
                 >
-                  <span>Request a Quote</span>
+                  <span>Explore Grades</span>
                   <ArrowRight
                     size={15}
                     className="text-[#C41E22] group-hover:translate-x-1 transition-transform"
                   />
-                </button>
+                </a>
               </div>
             </div>
           </div>
