@@ -63,7 +63,9 @@ export function HeroMovara({ onOpenQuote }) {
         <img
           ref={bgRef}
           src="/images/hero-bg.png"
-          alt="Crimson-red bulk bitumen emulsion tanker inside architectural concrete bay"
+          alt="Glossy black liquid bitumen emulsion pouring inside an industrial studio bay"
+          fetchPriority="high"
+          decoding="sync"
           className="absolute inset-x-0 -top-[6%] w-full h-[112%] object-cover object-center will-change-transform scale-[1.06]"
         />
         {/* Minimal top bar scrim */}
